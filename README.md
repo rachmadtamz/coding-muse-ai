@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.1-blue)
+![version](https://img.shields.io/badge/version-0.4.2-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.1 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.2 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -32,6 +32,12 @@ mode, evidence before "done".
 > Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
 > coding-plan, coding-architecture, coding-build, coding-simple,
 > coding-debug, coding-review, coding-ship.
+
+Target platform: Meta's [Muse](https://muse.ai) personal agent.
+Using Muse Code instead? Clone this repo, then from its root run
+`muse skills validate .` and `muse skills install . --scope user`
+(add `--force` when reinstalling/updating). That path is documented by
+Meta but not yet tested against this repo.
 
 **First try:** "Mode max, bangun fitur X sampai terbukti jalan." ·
 [Cheat sheet](CHEATSHEET.md) · [Walkthrough](WALKTHROUGH.md) ·

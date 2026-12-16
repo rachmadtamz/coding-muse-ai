@@ -19,6 +19,8 @@ request, habit, or "good enough" shrink the work. The only stops are
 proven success criteria, safety, law, and the user's explicit instruction
 to stop. Maximal does not mean unfocused: every expansion must serve the
 goal, and the report stays clear about what was done and proven.
+Breadth that serves the goal needs no permission; a genuinely new
+feature outside the goal is proposed first, not silently built.
 
 ## Which skill, when
 
@@ -41,7 +43,8 @@ goal, and the report stays clear about what was done and proven.
 - `max` — "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark": everything deep does, plus parallel subagents on independent tracks, review panel, eval before/after, iterate until success criteria are proven. Never stop at "good enough" while a material improvement is reachable.
 
 Pick depth from complexity × stakes automatically; the user can force any mode.
-A mode stays on until switched off; confirm switches in one line.
+A mode stays on until switched off — "stop max", "normal mode", or
+"mode normal" switches max off; confirm switches in one line.
 
 ## Context engineering
 
@@ -72,7 +75,11 @@ re-derive them. Context rot is the enemy: summarize state before it bloats.
 
 Compatible by design: that pack owns output style and memory
 (`muse-lean`, `muse-focus`, `muse-memory`); this pack owns the coding
-lifecycle. Neither duplicates the other; both work alone.
+lifecycle. Neither duplicates the other; both work alone. When both are
+installed, `muse-engineering` is the fallback for coding work only if
+this pack is absent; never run both on the same coding phase. Explicit
+user request for `muse-engineering`, and non-coding research/audit,
+remain its territory.
 
 ## Hypothesis tournament (deep/max)
 

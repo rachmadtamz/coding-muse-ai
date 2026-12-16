@@ -45,6 +45,23 @@ class ValidatePack(unittest.TestCase):
             self.assertIn("broken link", r.stdout)
             self.assertIn("placeholder", r.stdout)
 
+    def test_invalid_yaml_frontmatter_fails(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = pathlib.Path(td)
+            (root / "scripts").mkdir()
+            shutil.copy(ROOT / "scripts/validate-pack.py",
+                        root / "scripts/validate-pack.py")
+            skill = root / "skills" / "coding-x"
+            skill.mkdir(parents=True)
+            (skill / "SKILL.md").write_text(
+                "---\nname: coding-x\n"
+                "description: A long enough description with states: "
+                "needs-info, ready-for-agent inside a plain scalar.\n"
+                "---\nBody.\n")
+            r = run([PY, str(root / "scripts/validate-pack.py")])
+            self.assertEqual(r.returncode, 1)
+            self.assertIn("YAML", r.stdout)
+
 
 class EvalPack(unittest.TestCase):
     def test_repo_passes_json(self):

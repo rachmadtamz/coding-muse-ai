@@ -1,4 +1,14 @@
 # Changelog
+## 0.4.2 — 2026-12-16
+- External audit (Claude) reviewed claim by claim; see
+  CLAUDE-AUDIT-REVIEW.md. Accepted: fix invalid YAML frontmatter in
+  coding-plan (real bug), validator now parses frontmatter as YAML with
+  a deliberate-failure test, "mode normal" switches max off in the
+  router, muse-engineering precedence (coding fallback), platform
+  statement with Muse Code path labelled unverified. Rejected:
+  approval-gating breadth (owner's explicit no-limit instruction stands;
+  only features outside the goal are proposed first) and stale-base
+  removal of BENCHMARK-PROTOCOL.md.
 ## 0.4.1 — 2026-12-16
 - BENCHMARK-PROTOCOL.md: ready-to-run blind A/B protocol for both packs
   (clean Muse vs both packs installed, 10 copy-paste tasks with

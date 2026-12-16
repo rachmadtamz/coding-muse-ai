@@ -1,6 +1,6 @@
 ---
 name: coding-plan
-description: Turn an aligned idea into a spec, tickets, and phase plan. Use for features, projects, milestones, or when the user says "buat spec", "write a spec", "pecah jadi tiket", "break into tickets", "rencana fase", "plan this", "setup proyek", "scaffold", "mulai proyek baru", "triage", "triase issue". Plans fit fresh context and declare dependencies. Issue triage states: needs-info, ready-for-agent, ready-for-human.
+description: Turn an aligned idea into a spec, tickets, and phase plan. Use for features, projects, milestones, or when the user says "buat spec", "write a spec", "pecah jadi tiket", "break into tickets", "rencana fase", "plan this", "setup proyek", "scaffold", "mulai proyek baru", "triage", "triase issue". Plans fit fresh context and declare dependencies. Issue triage states (needs-info, ready-for-agent, ready-for-human).
 ---
 
 # Coding Plan
