@@ -1,0 +1,37 @@
+---
+name: coding-simple
+description: Smallest complete solution, anti over-engineering. Use when a solution is growing, reviewing for bloat, or when the user says "sederhana saja", "keep it simple", "ponytail", "jangan over-engineering", "utang teknis", "tech debt". Simplicity as a tool, never a cap on ambition.
+---
+
+# Coding Simple
+
+The smallest change that fully solves the problem. Nothing speculative.
+
+## Rules
+
+- Minimum that fully solves it: no features beyond the ask, no single-use
+  abstractions, no unrequested configurability, no error handling for
+  impossible scenarios.
+- Abstraction earns its place at the second real use, not the first imagined one.
+- Prefer deleting code to adding it; prefer the standard library and proven
+  dependencies to hand-rolled machinery.
+- 200 lines that could be 50: rewrite before shipping. Test: would a senior
+  engineer call this overcomplicated? Then simplify.
+- Scope signal, not a cap: a diff sprawling beyond the request means stop,
+  re-cut into verified increments, and confirm scope — then do all of it
+  if the goal needs it. Simplicity never vetoes a materially better result;
+  offer the bigger approach when it wins, with its cost stated.
+
+## Debt ledger
+
+- Shortcuts taken knowingly are recorded, not hidden: what, why, what it
+  costs later, what triggers repayment. A short ledger in the repo or
+  STATE file beats tribal memory.
+- Review/audit passes hunt bloat specifically: dead code, duplicate logic,
+  speculative generality, wrappers around wrappers. Report findings ranked
+  by removal value; delete what loses.
+
+## Balance
+
+Simple is not simplistic. Depth where the domain is deep, plain where it
+isn't. The goal is maximum result per unit of complexity — at any scale.

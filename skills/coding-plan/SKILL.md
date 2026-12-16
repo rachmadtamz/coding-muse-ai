@@ -1,0 +1,56 @@
+---
+name: coding-plan
+description: Turn an aligned idea into a spec, tickets, and phase plan. Use for features, projects, milestones, or when the user says "buat spec", "write a spec", "pecah jadi tiket", "break into tickets", "rencana fase", "plan this", "setup proyek", "scaffold", "mulai proyek baru". Plans fit fresh context and declare dependencies.
+---
+
+# Coding Plan
+
+Discuss → Plan → Execute → Verify → Ship, one phase at a time.
+A plan nobody can execute in fresh context is a wish.
+
+## Spec first
+
+- Synthesize what was aligned into a spec (`templates/spec.md`): problem,
+  goal, users, behaviour, edge cases, out of scope, success criteria with
+  how each is verified. Quiz which modules are touched before writing.
+- Research primary sources for anything the spec depends on (APIs, docs,
+  prior art); capture findings with citations, not vibes.
+- Huge work, more than one session can hold: keep a shared map of decision
+  tickets and resolve them one at a time until the destination is clear.
+
+## Tickets with edges
+
+- Break the spec into tracer-bullet tickets: each one a thin vertical slice
+  that runs end to end, each declaring its blocking edges. No horizontal
+  layers that only work when everything lands.
+- Order by dependency and risk: riskiest unknown earliest, so failure is
+  cheap. Mark which tickets are independent — that frontier is where
+  parallel subagents run (`coding-build`).
+- Each ticket states: goal, scope, acceptance check, and what it must not
+  touch. A ticket an executor can't verify alone is too vague.
+
+## Phase plan
+
+- Group tickets into phases/milestones that each end verified and shippable.
+  Every phase repeats the loop: discuss decisions, plan, execute in waves,
+  verify by walking through what was built, ship, archive, repeat.
+- Keep `STATE.md` current: goal, phase, done, next, decisions, risks.
+  Artifacts survive sessions; chat history doesn't.
+- Verify the plan fits a fresh context window before executing: if an
+  executor needs the whole history to start, split or write more down.
+
+## Scale
+
+Quick task: three lines — goal, steps, check. Max mode: full spec, ticket
+graph, parallel waves, review gates. The plan grows with the work; there
+is no cap on steps when the work needs them.
+
+## Project setup and context engineering
+
+New project or new repo: scaffold the smallest runnable skeleton first
+(build, test, lint, one vertical slice green), then steering artifacts the
+next session will read — README with run/test commands, glossary, STATE,
+conventions (style, commit format, what not to touch). Detect the existing
+stack and conventions before choosing tools; never fight the repo's grain
+without an ADR. Context is engineered, not hoped for: heavy research and
+planning go to fresh-context subagents, the main session holds decisions.

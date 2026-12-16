@@ -1,0 +1,61 @@
+---
+name: coding-align
+description: Align before building code. Use when starting a feature, product, or change, when requirements are fuzzy, or when the user says "grill me", "tanya saya dulu", "office hours", "uji ide ini", "brainstorm", "ideasi", "cari ide", "riset dulu", "discovery". Builds shared language and challenges framing before any code.
+---
+
+# Coding Align
+
+Misalignment is the most common failure mode. Fix it before building.
+
+## Grill the idea
+
+- Ask detailed questions until the goal, users, constraints, and success
+  criteria are explicit. One sharp question at a time when answers branch;
+  batch when they don't. Scale the grilling to the stakes — a rename needs
+  none, a product needs a session.
+- Push back on framing: is this the real problem, or a symptom? What would
+  a chief-of-staff / CEO / domain expert say is actually being asked?
+- Name assumptions explicitly. Multiple interpretations: name them, never
+  pick silently. Simpler approach exists: say so, even against the request.
+- Explore alternatives before committing: at least the obvious one and the
+  ambitious one, with trade-offs. Recommend one; decide, don't dump options.
+
+## Shared language
+
+- Build a glossary of domain terms (`GLOSSARY.md` template in this pack):
+  one term per concept, used identically in conversation, code, and docs.
+  Concise language cuts verbosity, naming drift, and thinking tokens.
+- Challenge terms against the glossary as they appear; stress-test with
+  edge-case scenarios; update the glossary inline when language sharpens.
+- Record hard-to-explain decisions as ADRs while they are fresh
+  (`coding-architecture` owns the format).
+
+## Roles when useful
+
+Borrow the lens the task needs — analyst (what's true), product (who it's
+for, what wins), architect (what shape), UX (what it feels like),
+engineer (what it costs). One lens at a time, named, so advice doesn't blur.
+Party mode: several lenses argue the same question, then converge.
+
+## Exit criteria
+
+Alignment is done when you can state, in the shared language: the goal,
+who it serves, what success looks like and how it will be verified, what is
+out of scope, and the riskiest unknown. Then hand to `coding-plan`.
+Trivial task: skip the ritual, just build.
+
+## Brainstorm before converging
+
+When the shape is still open, diverge first: generate many options without
+judging (variations, inversions, analogies from other domains, the 10x
+version and the weekend version), then cluster, then converge with explicit
+criteria. Brainstorming is for widening the option space; grilling is for
+stress-testing the chosen one. Never brainstorm when the user already
+decided — align and build.
+
+## Research and discovery
+
+Unknowns that change the design get researched before they get guessed:
+primary sources (official docs, source code, specs), prior art, and what
+users actually do. Capture findings with citations in the spec or STATE
+file. Timebox spikes: a research question, a deadline, a written answer.

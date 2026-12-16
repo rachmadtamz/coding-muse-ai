@@ -1,0 +1,77 @@
+---
+name: coding-review
+description: Adversarial code review, QA, and safety guard. Use when reviewing a diff or PR, before shipping, or when the user says "review", "audit kode", "QA", "cek keamanan", "security review", "review panel", "e2e", "integration test", "performa", "performance", "CI", "pipeline". Two axes, evidence over opinion.
+---
+
+# Coding Review
+
+Review that catches blocking bugs, not style noise. Evidence over opinion.
+
+## Two axes, run independently
+
+- **Standards**: does the diff follow the repo's coding standards and shared
+  language, plus a baseline smell check (duplication, dead code, shallow
+  modules, speculative generality)?
+- **Spec**: does it faithfully implement the originating issue/spec —
+  every acceptance criterion, edge case, and out-of-scope boundary?
+Run them as parallel tracks so neither pollutes the other; merge findings
+ranked: blocking, should-fix, nit. Auto-fix the safe ones, ask on the rest.
+
+## Adversarial panel (deep/max)
+
+Independent reviewers with different lenses, each trying to break the change:
+correctness (races, nulls, boundaries), security (input validation, authz
+on every path, secrets in code/logs, least privilege, dependency trust),
+performance (N+1, unbounded loops, missing pagination), and failure modes
+(partial writes, retries, timeouts). A second independent read catches what
+the first rationalised away. Findings need a concrete failure scenario —
+input, state, wrong outcome — or they are opinions.
+
+## QA in the real thing
+
+- Exercise the built product the way users do: real browser/app/API, real
+  data shapes. Reproduce bugs found, fix, add the regression test.
+- Health check: build, tests, lint, types, dependency audit — run, don't assume.
+
+## Guard
+
+- Destructive commands and irreversible operations: name the blast radius
+  and confirm before running. Prefer reversible paths (branch, backup,
+  dry-run) so speed stays safe.
+- Freeze scope during review: findings about unrelated code go to the debt
+  ledger (`coding-simple`), not into this diff.
+
+## Receiving review
+
+Verify each finding against the code before agreeing; fix root causes;
+push back with evidence when a finding is wrong. No performative agreement.
+
+## QA matrix
+
+Test at every level the risk deserves: unit for logic, integration for
+seams and contracts, end-to-end for critical user journeys, manual/exploratory
+for what automation can't judge (feel, copy, real devices). Flaky tests are
+bugs — quarantine with an owner and a fix date, never ignore. Test data
+mirrors real shapes; mocks never mock the thing being proven.
+
+## Security pass
+
+Threat-model the change: trust boundaries, authn/authz on every path,
+input validation, injection, secrets in code/logs/history, dependency
+supply chain, least privilege, safe defaults, error messages that don't
+leak. Findings need a concrete attack scenario; fixes get regression tests.
+
+## Performance pass
+
+Measure with a representative workload before and after: latency
+percentiles, throughput, memory, bundle/startup where relevant. Profile to
+find the hot spot; optimise the measured bottleneck, not the guessed one.
+Budgets are regression gates in CI once a number matters.
+
+## CI/CD gates
+
+The pipeline runs what review claims: build, unit/integration/e2e, lint,
+types, security and dependency scans, performance budgets. Red pipeline
+blocks merge; flaky pipeline gets fixed like a product bug. Deploy is
+automated, observable, and reversible — a pipeline nobody trusts is
+decoration.

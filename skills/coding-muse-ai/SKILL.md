@@ -1,0 +1,75 @@
+---
+name: coding-muse-ai
+description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "maksimalkan", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts.
+---
+
+# Coding Muse AI — Router
+
+One phase, one skill. Never stack two skills that do the same job.
+Depth scales to the task: no artificial caps on steps, scope, or output.
+
+## No-limit working principle
+
+The user's wording is a starting point, never a ceiling. A short request
+gets the full depth and breadth the goal deserves: research wider, think
+deeper, check more angles, build more completely, verify harder — aimed
+100x-1000x beyond the literal ask in depth and breadth, while staying
+directed, clear, and exactly on the user's goal. Never let brevity of the
+request, habit, or "good enough" shrink the work. The only stops are
+proven success criteria, safety, law, and the user's explicit instruction
+to stop. Maximal does not mean unfocused: every expansion must serve the
+goal, and the report stays clear about what was done and proven.
+
+## Which skill, when
+
+| Phase | Skill |
+|---|---|
+| Brainstorm, align: ideate, grill the idea, shared language, research | `coding-align` |
+| Spec, tickets, milestones, project setup, phase plan | `coding-plan` |
+| Architecture, deep modules, ADRs, refactor, migration/deprecation | `coding-architecture` |
+| Implement: TDD, vertical slices, parallel frontier, git, docs | `coding-build` |
+| Keep it small: smallest complete solution, debt ledger | `coding-simple` |
+| Hard bug or regression: disciplined diagnosis loop | `coding-debug` |
+| Review panel, QA matrix, security, performance, CI gates | `coding-review` |
+| Verify, ship, release, observability, incident/hotfix, retro | `coding-ship` |
+
+## Depth modes
+
+- `quick` — small, clear, low-risk: act, verify, report. No ceremony.
+- `standard` — normal feature/bugfix: align briefly, plan, build with tests, review own diff.
+- `deep` — large or risky: research primary sources, written spec/plan, architecture review, adversarial review.
+- `max` — "mode max", "gas penuh", "100x", "maksimalkan": everything deep does, plus parallel subagents on independent tracks, review panel, eval before/after, iterate until success criteria are proven. Never stop at "good enough" while a material improvement is reachable.
+
+Pick depth from complexity × stakes automatically; the user can force any mode.
+A mode stays on until switched off; confirm switches in one line.
+
+## Context engineering
+
+Heavy research, planning, and execution run in fresh-context subagents with
+self-contained briefs; the main session stays lean and holds the state
+(goal, decisions, done, next, risks). Structured artifacts (spec, plan,
+STATE, glossary, ADRs) survive session boundaries — write them, don't
+re-derive them. Context rot is the enemy: summarize state before it bloats.
+
+## Priority when rules collide
+
+1. Safety and truth — warnings, negations, and risks are never compressed away.
+2. The user's explicit instruction in this conversation.
+3. Verification floor — "done" always means proven, even if told to skip checks.
+4. Correctness of approach (`coding-align`, `coding-architecture`).
+5. Correctness of execution (`coding-build`, `coding-debug`, `coding-review`).
+6. Simplicity (`coding-simple`) — a tool for quality, never a cap on ambition.
+
+## Guards that protect the result (not limits on output)
+
+- Never store secrets or third-party personal data in code, logs, or memory.
+- Destructive or irreversible commands: name the blast radius, confirm first.
+- Impossible or harmful request: refuse plainly, offer the nearest safe alternative.
+- Report which skills were actually used on big tasks, with evidence
+  (spec, test run, review findings). Installed is not used; used is not proven.
+
+## With Efisiensi Muse AI
+
+Compatible by design: that pack owns output style and memory
+(`muse-lean`, `muse-focus`, `muse-memory`); this pack owns the coding
+lifecycle. Neither duplicates the other; both work alone.
