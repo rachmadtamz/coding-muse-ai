@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # Keep GitHub Actions current so CI never rots on a deprecated runtime
+  # (the Node 20 -> 24 warning is exactly what this prevents).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

@@ -19,4 +19,8 @@ code shipped with evidence. Each claim needs a test.
    labelled not yet proven. "100x" is ambition/mode name, never a
    measured multiplier.
 
-Record results with dates in ASPECT-TEST-RESULTS.md.
+The measurable part runs as code: `python3 scripts/eval-pack.py`
+(trigger uniqueness, description overlap, words per skill, links,
+version consistency) and `bash tests/run.sh` (script unit tests,
+pass and deliberate-failure cases). Record results with dates in
+ASPECT-TEST-RESULTS.md.

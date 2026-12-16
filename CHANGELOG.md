@@ -1,4 +1,12 @@
 # Changelog
+## 0.4.0 — 2026-12-16
+- Hardening to the ceiling: script unit tests with deliberate-failure
+  cases (tests/test_scripts.py, tests/run.sh), measured eval harness
+  (scripts/eval-pack.py: trigger uniqueness, description overlap,
+  words per skill, version consistency), CODE_OF_CONDUCT.md, pull
+  request template, dependabot for GitHub Actions, docs/README.md
+  documentation map, Indonesian glossary of technical terms, FAQ and
+  consistency fixes. No skill behaviour or trigger changed.
 ## 0.3.3 — 2026-12-16
 - Source-coverage audit: all six source projects inventoried item by
   item (246 items) against the nine skills; missing essence added

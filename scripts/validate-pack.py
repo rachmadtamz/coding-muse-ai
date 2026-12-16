@@ -23,7 +23,9 @@ for p in root.rglob("*.md"):
             errors.append(f"{p.relative_to(root)}: broken link {target}")
     if re.search(r"\b(TODO|FIXME|XXX)\b|<owner>|<username>", t):
         errors.append(f"{p.relative_to(root)}: placeholder left")
-for rel in ["scripts/bootstrap-tools.sh", "scripts/check-tools.py", "docs/tools.md"]:
+for rel in ["scripts/bootstrap-tools.sh", "scripts/check-tools.py",
+            "scripts/eval-pack.py", "tests/test_scripts.py", "tests/run.sh",
+            "docs/tools.md", "docs/README.md", "CODE_OF_CONDUCT.md"]:
     if not (root / rel).exists():
         errors.append(f"missing {rel}")
 print(f"skills: {len(skills)}")

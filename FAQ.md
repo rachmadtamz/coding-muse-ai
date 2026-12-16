@@ -64,7 +64,8 @@ No. It names the ambition and the max mode. Measured results are in
 claimed. This pack cannot bypass Muse's own platform or safety limits.
 
 ## Does it send my code anywhere?
-No. The pack is Markdown skills, templates, and one local validator script.
+No. The pack is Markdown skills, templates, and small local scripts
+(validator, eval, tool doctor/bootstrap) you can read before running.
 It contains no telemetry, no network calls, and no secret handling. See
 [SECURITY.md](SECURITY.md).
 

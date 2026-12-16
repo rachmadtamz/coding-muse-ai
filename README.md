@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.3-blue)
+![version](https://img.shields.io/badge/version-0.4.0-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.3.3 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.0 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -134,6 +134,11 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
 - `scripts/check-tools.py` — tool doctor, stdlib only, meaningful exit code.
 - `scripts/validate-pack.py` — validates frontmatter, internal links,
   placeholders, and measures pack size. Run: `python3 scripts/validate-pack.py`
+- `scripts/eval-pack.py` — measured eval: trigger uniqueness, description
+  overlap, words per skill, version consistency. Numbers, not claims.
+- `tests/` — unit tests for every script, pass and deliberate-failure
+  cases. Run everything: `bash tests/run.sh`
+- [docs/README.md](docs/README.md) — map of every document by question.
 - `templates/` — spec, plan/STATE, ADR, glossary, review, ship report, incident, migration,
   hypothesis tournament, threat model, benchmark report.
 - [SOURCE-COVERAGE.md](SOURCE-COVERAGE.md) — one-by-one audit of all six
@@ -144,7 +149,7 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.
 - [EXAMPLES-LANGUAGES.md](EXAMPLES-LANGUAGES.md) — JavaScript/TypeScript,
   Python, Rust/Go, and web project examples.
-- [RELEASE-v0.3.2.md](RELEASE-v0.3.2.md) — paste-ready release notes,
+- [RELEASE-v0.4.0.md](RELEASE-v0.4.0.md) — paste-ready release notes,
   repository description, and topics for the owner.
 - [CHEATSHEET.md](CHEATSHEET.md) — every trigger and mode on one page.
 - [WALKTHROUGH.md](WALKTHROUGH.md) — one request, end to end.
@@ -209,6 +214,14 @@ python3 scripts/check-tools.py
 ```
 
 Panduan lengkap: [docs/tools.md](docs/tools.md).
+
+**Istilah singkat:** TDD = tes ditulis dulu, gagal, baru kode dibuat
+sampai tes lulus. ADR = catatan keputusan arsitektur dan alasannya.
+PR = pull request, usulan perubahan kode untuk direview. CI =
+pemeriksaan otomatis di GitHub setiap ada perubahan. Review
+adversarial = review yang sengaja menyerang kode sendiri mencari
+celah. Turnamen hipotesis = beberapa pendekatan bersaing dinilai,
+yang menang dibuktikan dengan eksperimen.
 
 **Jujur soal klaim:** "1000x" adalah nama ambisi dan mode, bukan pengali
 terukur. Angka terukur ada di
