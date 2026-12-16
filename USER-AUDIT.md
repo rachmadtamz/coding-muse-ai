@@ -16,5 +16,8 @@ Audited as a new user, not as the author. Findings and fixes:
 | 10 | Sharpness/overlap | Router owns phases; efisiensi-muse-ai owns output/memory | No duplicate function found; boundary stated in README and FAQ |
 
 Still not proven from here: first-run experience in another person's Muse,
-real-user feedback, controlled blind benchmarks. CI proves itself on the
-first push that triggers it.
+real-user feedback, controlled blind benchmarks. CI workflow file is prepared locally (.github/workflows/validate.yml,
+YAML-validated) but the GitHub App used for pushing lacks the workflows
+permission (403 on that path, verified 2026-12-16), so it is not on
+GitHub yet; the repo owner can add it via the GitHub web UI in one paste,
+after which CI runs the validator on every push/PR.
