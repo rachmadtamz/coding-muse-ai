@@ -4,6 +4,7 @@
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
+[![validate-pack](https://github.com/rachmadtamz/coding-muse-ai/actions/workflows/validate.yml/badge.svg)](https://github.com/rachmadtamz/coding-muse-ai/actions/workflows/validate.yml)
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
@@ -34,6 +35,7 @@ mode, evidence before "done".
 
 **First try:** "Mode max, bangun fitur X sampai terbukti jalan." ·
 [Cheat sheet](CHEATSHEET.md) · [Walkthrough](WALKTHROUGH.md) ·
+[Examples by language](EXAMPLES-LANGUAGES.md) ·
 [FAQ](FAQ.md) · [Bahasa Indonesia](#bahasa-indonesia)
 
 A coding skill pack for [Muse](https://muse.ai) that distils the best
@@ -137,6 +139,10 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
 - [WORKFLOW-COVERAGE.md](WORKFLOW-COVERAGE.md) — every coding phase mapped to its owner skill: brainstorm to incident.
 - `docs/muse-tools.md` — how each phase maps to Muse tools.
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.
+- [EXAMPLES-LANGUAGES.md](EXAMPLES-LANGUAGES.md) — JavaScript/TypeScript,
+  Python, Rust/Go, and web project examples.
+- [RELEASE-v0.3.2.md](RELEASE-v0.3.2.md) — paste-ready release notes,
+  repository description, and topics for the owner.
 - [CHEATSHEET.md](CHEATSHEET.md) — every trigger and mode on one page.
 - [WALKTHROUGH.md](WALKTHROUGH.md) — one request, end to end.
 - [FAQ.md](FAQ.md) — install help, conflicts, update, uninstall.
