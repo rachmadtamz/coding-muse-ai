@@ -47,6 +47,15 @@ One page. Every trigger, mode, and phase owner. English and Indonesian work.
 4. "Review diff ini secara adversarial." → multi-lens panel with evidence.
 5. "Sederhana saja: [tugas kecil]." → quick mode, smallest complete fix.
 
+## Tools — one command
+
+```bash
+bash scripts/bootstrap-tools.sh --yes   # git, Node LTS, Python 3, rg, jq, curl, make
+python3 scripts/check-tools.py          # doctor: versions or MISSING
+```
+
+Or tell Muse: "instal tools coding yang dibutuhkan". Guide: docs/tools.md.
+
 ## Rules that never bend
 
 - "Done" means verified with evidence, never just written.

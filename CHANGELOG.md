@@ -1,4 +1,13 @@
 # Changelog
+## 0.3.2 — 2026-12-16
+- One-command tool bootstrap: scripts/bootstrap-tools.sh installs git,
+  Node.js LTS + npm, Python 3 + pip, ripgrep, jq, curl, make/build tools
+  (Homebrew on macOS, apt on Debian/Ubuntu/WSL, winget commands on
+  Windows; --check/--dry-run/--yes, idempotent, asks first).
+  scripts/check-tools.py doctor (stdlib, exit code). docs/tools.md.
+  README/CHEATSHEET/FAQ tools sections. CI actions bumped locally to
+  checkout@v7 + setup-python@v7 (Node 24 native; owner re-pastes the
+  workflow file via web UI — GitHub App cannot push workflow paths).
 ## 0.3.1 — 2026-12-16
 - User-side audit release: 60-seconds README with install prompt at top,
   quickstart table, CHEATSHEET.md, WALKTHROUGH.md, FAQ.md (EN+ID),

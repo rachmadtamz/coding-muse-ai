@@ -48,6 +48,15 @@ Ask Muse to remove the nine `coding-*` skills and validate the registry.
 Nothing else on your system was installed: no binaries, no daemons, no
 telemetry, no accounts.
 
+## Do I install Node.js, Python, etc. one by one?
+No. One command installs the core set together:
+`bash scripts/bootstrap-tools.sh --yes` (git, Node.js LTS + npm,
+Python 3 + pip, ripgrep, jq, curl, make/build tools; Homebrew on macOS,
+apt on Debian/Ubuntu/WSL, winget commands printed on Windows).
+`python3 scripts/check-tools.py` reports what is present or missing.
+Inside Muse most tools are already built in. See
+[docs/tools.md](docs/tools.md).
+
 ## Is "1000x" a measured claim?
 No. It names the ambition and the max mode. Measured results are in
 [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) and
@@ -75,6 +84,12 @@ Muse menyesuaikan ke bahasa proyekmu.
 **Update/uninstall?** Instal ulang dari URL yang sama untuk update; minta
 Muse menghapus 9 skill `coding-*` untuk uninstall. Tidak ada binary,
 daemon, atau telemetri yang tertinggal.
+
+**Tools instal satu per satu?** Tidak. Satu perintah:
+`bash scripts/bootstrap-tools.sh --yes` memasang git, Node.js LTS,
+Python 3, ripgrep, jq, curl, dan make sekaligus;
+`python3 scripts/check-tools.py` memeriksa yang sudah ada. Panduan:
+docs/tools.md.
 
 **"1000x" terukur?** Tidak, itu nama ambisi/mode. Angka terukur ada di
 ASPECT-TEST-RESULTS.md dan AUDIT-RESULTS.md.

@@ -1,13 +1,13 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.1-blue)
+![version](https://img.shields.io/badge/version-0.3.2-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.3.1 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.2 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -110,8 +110,26 @@ Full trigger list: [CHEATSHEET.md](CHEATSHEET.md). End-to-end example:
 - `max` ("mode max", "gas penuh", "100x", "maksimalkan"): parallel
   subagents, review panel, eval before/after, iterate until proven.
 
+## Tools — one command, not one by one
+
+Core coding tools (git, Node.js LTS + npm, Python 3 + pip, ripgrep, jq,
+curl, make/build tools) install together:
+
+```bash
+bash scripts/bootstrap-tools.sh          # check, show plan, ask first
+bash scripts/bootstrap-tools.sh --yes    # install missing, no prompt
+python3 scripts/check-tools.py           # doctor: versions or MISSING
+```
+
+macOS via Homebrew, Debian/Ubuntu/WSL via apt, Windows via printed
+winget commands. Idempotent, asks before installing, no hidden
+downloads. Inside Muse most tools are already built in; this is for
+your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
+
 ## Included tools and templates
 
+- `scripts/bootstrap-tools.sh` — one-command tool bootstrap (above).
+- `scripts/check-tools.py` — tool doctor, stdlib only, meaningful exit code.
 - `scripts/validate-pack.py` — validates frontmatter, internal links,
   placeholders, and measures pack size. Run: `python3 scripts/validate-pack.py`
 - `templates/` — spec, plan/STATE, ADR, glossary, review, ship report, incident, migration,
@@ -172,6 +190,16 @@ di [WALKTHROUGH.md](WALKTHROUGH.md), tanya jawab di [FAQ.md](FAQ.md).
 
 **Bahasa pemrograman:** semua. Paket ini workflow, bukan framework;
 Muse menyesuaikan tes dan tool ke bahasa proyekmu.
+
+**Tools satu perintah** — tidak instal satu per satu (git, Node.js LTS,
+Python 3, ripgrep, jq, curl, make):
+
+```bash
+bash scripts/bootstrap-tools.sh --yes
+python3 scripts/check-tools.py
+```
+
+Panduan lengkap: [docs/tools.md](docs/tools.md).
 
 **Jujur soal klaim:** "1000x" adalah nama ambisi dan mode, bukan pengali
 terukur. Angka terukur ada di
