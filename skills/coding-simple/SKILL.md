@@ -1,6 +1,6 @@
 ---
 name: coding-simple
-description: Smallest complete solution, anti over-engineering. Use when a solution is growing, reviewing for bloat, or when the user says "sederhana saja", "keep it simple", "ponytail", "jangan over-engineering", "utang teknis", "tech debt". Simplicity as a tool, never a cap on ambition.
+description: Smallest complete solution, anti over-engineering. Use when a solution is growing, reviewing for bloat, or when the user says "sederhana saja", "keep it simple", "ponytail", "jangan over-engineering", "utang teknis", "tech debt", "tangga keputusan", "shortcut ledger". Simplicity as a tool, never a cap on ambition.
 ---
 
 # Coding Simple
@@ -45,3 +45,19 @@ Delete before adding — every addition first asks what it replaces.
 Prove simplicity didn't cost capability: same acceptance tests, same
 benchmarks, fewer concepts. If a simpler shape loses a material
 capability, it's not simple, it's smaller — say so and keep the capability.
+
+## The ladder, shortcut markers, never cut
+
+Before writing code, climb the ladder and stop at the first rung that
+fully solves it: does this need to exist, does the codebase already have
+it, does the standard library or platform provide it, does an installed
+dependency cover it, does one readable line do it — only then write the
+minimum. A vague request gets the smallest core version, named as such.
+Never cut to be small: trust-boundary validation, data-loss error
+handling, security, accessibility, hardware calibration, or what the user
+explicitly asked for. Knowing shortcuts are marked in code with their
+limit and the trigger to revisit; audits harvest every marker into the
+debt ledger and flag trigger-less ones as silent rot. Broken windows —
+stubs, TODOs, skipped tests, unverified claims — are ledgered too, and
+shipping past them needs a written waiver. Close by naming what was
+deliberately skipped and its risk.

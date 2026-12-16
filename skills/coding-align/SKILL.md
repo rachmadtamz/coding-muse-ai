@@ -1,6 +1,6 @@
 ---
 name: coding-align
-description: Align before building code. Use when starting a feature, product, or change, when requirements are fuzzy, or when the user says "grill me", "tanya saya dulu", "office hours", "uji ide ini", "brainstorm", "ideasi", "cari ide", "riset dulu", "discovery". Builds shared language and challenges framing before any code.
+description: Align before building code. Use when starting a feature, product, or change, when requirements are fuzzy, or when the user says "grill me", "tanya saya dulu", "office hours", "uji ide ini", "brainstorm", "ideasi", "cari ide", "riset dulu", "discovery", "kill or continue", "lanjut atau bunuh", "kuesioner", "questionnaire". Builds shared language and challenges framing before any code.
 ---
 
 # Coding Align
@@ -70,3 +70,17 @@ its blast radius if wrong, attack the riskiest assumption first, and ask
 the highest-information question available — the one whose answer changes
 the most downstream decisions. Success is defined measurably before
 building: metric, threshold, and how it will be observed.
+
+## Forcing questions, questionnaire, re-pitch
+
+Product ideas face forcing questions before building: who wants this
+badly enough to pay or switch, what do they do today instead, who exactly
+is the first user, what is the narrowest wedge that proves demand, and
+does it fit where the world is going? The session ends in a written
+continue/kill verdict plus one dated proof task. A decision only someone
+else can make becomes an async questionnaire: grill who must answer, what
+each answer unlocks, and what happens on no-reply — then send questions,
+not a meeting. If the user says the explanation didn't land, re-pitch in
+plain language using the glossary, leading with the missing context —
+never repeat the same words louder. Claims carry tags: verified with a
+source, or assumed and named as such.

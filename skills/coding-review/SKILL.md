@@ -1,6 +1,6 @@
 ---
 name: coding-review
-description: Adversarial code review, QA, and safety guard. Use when reviewing a diff or PR, before shipping, or when the user says "review", "audit kode", "QA", "cek keamanan", "security review", "review panel", "e2e", "integration test", "performa", "performance", "CI", "pipeline". Two axes, evidence over opinion.
+description: Adversarial code review, QA, and safety guard. Use when reviewing a diff or PR, before shipping, or when the user says "review", "audit kode", "QA", "cek keamanan", "security review", "review panel", "e2e", "integration test", "performa", "performance", "CI", "pipeline", "audit repo", "whole repo audit", "freeze", "kunci direktori". Two axes, evidence over opinion. Whole-repo read-only audit, report-only QA, freeze edits to one directory.
 ---
 
 # Coding Review
@@ -88,3 +88,17 @@ wrong outcome. "Fast" is a benchmark (`templates/benchmark-report.md`:
 workload, environment, before/after percentiles) or it is not claimed.
 Reviewers who only praise are replaced; the panel's job is to break it
 here so users can't break it there.
+
+## Whole-repo audit, report-only, freeze and hard-deny
+
+Whole-repo audit is read-only and map-first: entry points, deploy config,
+assumed load, main data flows — then numbered findings in plain language
+(what, problem, smallest fix, cost of skipping), a verdict, and what was
+not examined. QA can run report-only when the user wants findings without
+changes. During debugging or production work, freeze edits to one named
+directory; edits outside it are refused until unfrozen. Some commands are
+hard-denied, not warned: recursive delete of root/home, force-push to the
+default branch. Periodic health sweeps score quality with a trend, audit
+low-value or duplicate tests, and audit CI for wall-clock and cost, not
+just green/red. Review lenses include verification-gap (what was never
+actually checked) and editorial quality of documents users rely on.

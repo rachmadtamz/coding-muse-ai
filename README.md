@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.2-blue)
+![version](https://img.shields.io/badge/version-0.3.3-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.3.2 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.3 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -136,6 +136,9 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
   placeholders, and measures pack size. Run: `python3 scripts/validate-pack.py`
 - `templates/` — spec, plan/STATE, ADR, glossary, review, ship report, incident, migration,
   hypothesis tournament, threat model, benchmark report.
+- [SOURCE-COVERAGE.md](SOURCE-COVERAGE.md) — one-by-one audit of all six
+  source projects: what essence is in, what was added in v0.3.3, what was
+  deliberately not taken and why.
 - [WORKFLOW-COVERAGE.md](WORKFLOW-COVERAGE.md) — every coding phase mapped to its owner skill: brainstorm to incident.
 - `docs/muse-tools.md` — how each phase maps to Muse tools.
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.

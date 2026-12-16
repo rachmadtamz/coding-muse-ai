@@ -1,4 +1,12 @@
 # Changelog
+## 0.3.3 — 2026-12-16
+- Source-coverage audit: all six source projects inventoried item by
+  item (246 items) against the nine skills; missing essence added
+  originally across every skill (decision ladder, shortcut markers,
+  triage, handoff, forcing questions, package legitimacy gate, honest
+  verifier, human-only wizard, whole-repo audit, freeze/hard-deny,
+  skill eval, and more). SOURCE-COVERAGE.md records per-source status,
+  coverage, and what was deliberately not taken. See that file.
 ## 0.3.2 — 2026-12-16
 - One-command tool bootstrap: scripts/bootstrap-tools.sh installs git,
   Node.js LTS + npm, Python 3 + pip, ripgrep, jq, curl, make/build tools

@@ -14,3 +14,7 @@ licenses of the six source projects:
 | [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | MIT | Context engineering, fresh-context subagents, phase loop, STATE artifacts, parallel waves |
 
 All six are MIT-licensed. This pack is MIT-licensed; see [LICENSE](LICENSE).
+
+Per-item coverage of each source, including what was added in v0.3.3
+and what was deliberately not taken, is recorded in
+[SOURCE-COVERAGE.md](SOURCE-COVERAGE.md).

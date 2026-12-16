@@ -44,3 +44,11 @@ guessing: structured logs, traces, and counters at the seam where reality
 diverges, with the observation that would kill each hypothesis written
 down before running it. A hypothesis that survives a discriminating test
 earns belief; one that was never at risk earns none.
+
+## Rationalisations to refuse
+
+"No time for a reproduction" — the reproduction is the time-saver.
+"Probably fixed" — run the loop. "Works on my machine" — name the
+differing variable. "Just retry it" — flaky is a bug with a rate to
+measure. "The test is wrong" — prove it before changing it. Each excuse
+skips the evidence step that would have caught the real cause.

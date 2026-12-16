@@ -1,6 +1,6 @@
 ---
 name: coding-ship
-description: Ship, release, changelog, verify before shipping. Observability, monitoring, incident and hotfix response, rollback, retrospective. Verify with evidence and learn. Use when finishing a branch, opening a PR, releasing, or when the user says "ship", "rilis", "release", "buat PR", "selesai, kirim", "retrospektif", "retro", "observability", "monitoring", "incident", "insiden", "hotfix", "rollback". Done means proven.
+description: Ship, release, changelog, verify before shipping. Observability, monitoring, incident and hotfix response, rollback, retrospective. Verify with evidence and learn. Use when finishing a branch, opening a PR, releasing, or when the user says "ship", "rilis", "release", "buat PR", "selesai, kirim", "retrospektif", "retro", "observability", "monitoring", "incident", "insiden", "hotfix", "rollback", "wizard", "langkah manual", "merge danger", "finishing branch". Done means proven. Human-only steps wizard, merge-danger verdict, honest verifier.
 ---
 
 # Coding Ship
@@ -65,3 +65,22 @@ criteria as live metrics with alerts on user-felt symptoms. Every ship
 feeds the learning loop: lessons, failed hypotheses, and new checks become
 memory entries or skill updates, dated, so the system compounds instead of
 repeating.
+
+## Human-only steps, PR shape, land and watch
+
+Steps only a human can do — credentials, third-party dashboards, cutovers —
+become a guided wizard: one step at a time, what to click or paste, how
+success is verified, never asking for secrets in chat. A PR carries the
+smallest visual that explains the change, before/after evidence, a
+merge-danger verdict (one-way vs two-way door, blast radius), and a
+receipt line bound to the commit naming checks that actually ran.
+Finishing a branch is an explicit menu — merge, PR, keep, discard — with
+workspace cleanup that never deletes uncommitted user work. After merge:
+wait for CI and deploy, then watch production health signals in a bounded
+window with rollback ready. The verifier is honest: test-proven items pass
+automatically, judgment items go to the human, unproven items stay
+unverified. Stale PRs get a verdict — modernise, rework, or close — with
+range evidence. When a skill itself fails in use, diagnose why (trigger
+missed, plan ignored) and fix the skill; eval skills by baseline, variant,
+rubric, trigger accuracy, and cross-skill trigger matrix before claiming
+they help.

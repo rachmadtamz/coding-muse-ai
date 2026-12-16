@@ -1,6 +1,6 @@
 ---
 name: coding-plan
-description: Turn an aligned idea into a spec, tickets, and phase plan. Use for features, projects, milestones, or when the user says "buat spec", "write a spec", "pecah jadi tiket", "break into tickets", "rencana fase", "plan this", "setup proyek", "scaffold", "mulai proyek baru". Plans fit fresh context and declare dependencies.
+description: Turn an aligned idea into a spec, tickets, and phase plan. Use for features, projects, milestones, or when the user says "buat spec", "write a spec", "pecah jadi tiket", "break into tickets", "rencana fase", "plan this", "setup proyek", "scaffold", "mulai proyek baru", "triage", "triase issue". Plans fit fresh context and declare dependencies. Issue triage states: needs-info, ready-for-agent, ready-for-human.
 ---
 
 # Coding Plan
@@ -66,3 +66,20 @@ planning go to fresh-context subagents, the main session holds decisions.
 - Sequence for fastest proof of value: the earliest slice should prove the
   riskiest value assumption end to end, not the easiest feature. If the
   proof fails, the plan pivots while pivoting is still cheap.
+
+## Triage, instruction audit, long documents
+
+Issues move through explicit triage states — needs-info, ready-for-agent,
+ready-for-human, wontfix — each with an owner of the next decision; nothing
+sits ownerless. Specs probe edge categories before finalising (boundaries,
+empty, encoding, ordering, precision, idempotency, concurrency) and list
+must-NOT prohibitions; each probe is covered, dismissed with a reason, or
+backstopped by a test. Acceptance criteria are structured must-haves that
+verification later checks one by one. Audit agent instructions
+(AGENTS.md/steering) into a ledger — retain, rewrite, relocate, automate,
+delete; pitfalls come only from observed agent mistakes, and rules a
+linter/CI can enforce become checks, not prose. Long documents get an
+index and topic shards so agents navigate without loading everything.
+Seeds and backlog items carry a trigger condition for promotion. Slice
+stories SPIDR-style (spike, path, interface, data, rules) around a walking
+skeleton that proves the end-to-end path first.

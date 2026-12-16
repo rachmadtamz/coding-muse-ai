@@ -67,3 +67,20 @@ explicitly — contracts at module boundaries, idempotency keys on retried
 operations, exactly-once claims proven or downgraded to at-least-once with
 deduplication. Concurrency is designed: ownership of shared state, lock
 ordering, race-free by construction where possible, stress-tested where not.
+
+## Per-task contract, baseline, package legitimacy
+
+Each parallel ticket closes with its own loop before integration:
+implementer report → independent review → fix loop until clean, under a
+completion contract (goal, scope, acceptance check, untouched areas).
+Before starting in a worktree, detect existing isolation and verify a
+clean baseline — tests green before your first change, so later red is
+yours. Never delete uncommitted user files. New dependencies pass a
+legitimacy gate: check the official registry (age, downloads, source
+repo); a brand-new or look-alike package needs a human checkpoint, and a
+failed install is never silently replaced with a similar name. External
+APIs get contract-checked fakes with a verification receipt, not hopeful
+mocks. Docs follow Diataxis kinds — tutorial, how-to, reference,
+explanation — chosen by reader need. Writing skills or steering files is
+test-driven: baseline failure without it, smallest text that fixes it,
+trigger tests, and rebuttals for the rationalisations that would skip it.

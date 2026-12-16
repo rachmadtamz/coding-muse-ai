@@ -1,6 +1,6 @@
 ---
 name: coding-muse-ai
-description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts.
+description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark", "handoff", "serah terima", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts. Coding handoff and resume between sessions.
 ---
 
 # Coding Muse AI — Router
@@ -102,3 +102,17 @@ Subagent results are claims, not facts. Cross-verify: re-run their checks,
 diff their artifacts against the brief, look for contradictions between
 tracks, and integrate only what survives. The coordinator owns the merged
 result and can name the evidence for every part.
+
+## Handoff, honest scope, evidence status
+
+Stopping mid-work or handing to another session/agent: write a handoff —
+goal, decisions made, done with evidence, next step, risks, blockers, and
+what not to redo. Resuming: read STATE/handoff and git status before acting;
+claim the handoff explicitly so two agents don't redo the same work.
+Fail closed on evidence: "could not look" is never reported as "not there";
+state the scope actually checked and mark the rest unreadable/unverified.
+Grey-area questions in autonomous work are classified before asking:
+reversible choices are decided and logged, irreversible or product choices
+go to the user. Every skill in this pack carries an evidence status
+(helps / no difference / harmful / untested) from evals; a skill proven to
+lose against plain prompting is deleted, not defended.

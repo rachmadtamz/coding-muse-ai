@@ -73,3 +73,20 @@ are reversible or explicitly accepted as not.
 - Threat-model the architecture (`templates/threat-model.md`): assets,
   trust boundaries, attacker capabilities, abuse cases — designed in, not
   reviewed in afterwards.
+
+## Diagrams, scored dimensions, convergence
+
+Complex plans must draw the flow — sequence, state, or data-flow diagram —
+because diagrams force hidden assumptions into the open; deepening
+candidates are presented as a visual report the user can compare, not a
+wall of text. Score design and developer-experience dimensions 0-10 with
+a picture of what 10 looks like; measure time-to-first-success for a new
+user or engineer, and treat error messages as an interface agents read.
+Plan review converges: plan → review → replan until no high-severity
+finding remains, with stall detection when cycles stop improving; a lone
+finding about a file or symbol existing needs source grounding. Map an
+unfamiliar codebase with parallel survey tracks (structure, data flow,
+tests, hot spots) into a written map before changing it. AI features get
+an AI-spec: failure modes, eval criteria, and fallback behaviour.
+Migration slices pass a parity gate against the old path and track trunk
+drift while they land.
