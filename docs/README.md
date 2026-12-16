@@ -30,6 +30,8 @@ Every document in this pack, by the question it answers.
   of the six source projects: what essence is in, what was not taken.
 - [../WORKFLOW-COVERAGE.md](../WORKFLOW-COVERAGE.md) — every coding
   phase mapped to its owner skill, brainstorm to incident.
+- [../BENCHMARK-PROTOCOL.md](../BENCHMARK-PROTOCOL.md) — blind A/B
+  benchmark vs a clean Muse; author may not judge.
 - [../EVAL.md](../EVAL.md) — evaluation plan;
   `scripts/eval-pack.py` runs the measurable part.
 - [../ASPECT-TEST-RESULTS.md](../ASPECT-TEST-RESULTS.md),

@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.0-blue)
+![version](https://img.shields.io/badge/version-0.4.1-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.0 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.1 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -156,6 +156,7 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
 - [FAQ.md](FAQ.md) — install help, conflicts, update, uninstall.
 - [SECURITY.md](SECURITY.md) — no telemetry, no secrets, how to report.
 - [EVAL.md](EVAL.md) — evaluation plan; [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) — measured results.
+- [BENCHMARK-PROTOCOL.md](BENCHMARK-PROTOCOL.md) — blind A/B protocol: clean Muse vs both packs, judged by someone who does not know which is which. The pack author is forbidden from judging.
 
 ## With Efisiensi Muse AI
 

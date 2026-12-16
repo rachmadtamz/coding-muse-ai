@@ -1,4 +1,11 @@
 # Changelog
+## 0.4.1 — 2026-12-16
+- BENCHMARK-PROTOCOL.md: ready-to-run blind A/B protocol for both packs
+  (clean Muse vs both packs installed, 10 copy-paste tasks with
+  objective criteria, blinding roles — pack author forbidden from
+  judging — rubric, recording sheet, pre-decided conclusion thresholds,
+  honest-reporting rules). Linked from README and docs map; validator
+  now requires it. No skill behaviour changed.
 ## 0.4.0 — 2026-12-16
 - Hardening to the ceiling: script unit tests with deliberate-failure
   cases (tests/test_scripts.py, tests/run.sh), measured eval harness
