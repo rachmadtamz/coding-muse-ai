@@ -66,6 +66,8 @@ HINTS = {
 def version_of(cmd, args):
     try:
         out = subprocess.run([cmd, *args], capture_output=True, text=True, timeout=10)
+        if out.returncode != 0:
+            return ""
         text = (out.stdout or out.stderr).strip().splitlines()
         return text[0].strip() if text else ""
     except Exception:
@@ -89,6 +91,15 @@ def check():
                 v = version_of(py, ["-m", "pip", "--version"])
                 if v:
                     found, version = f"{py} -m pip", v
+        # A present-but-broken or ancient tool is not healthy.
+        if found and not version:
+            found = None
+        if found and name in ("node", "python3"):
+            import re as _re
+            m = _re.search(r"(\d+)\.(\d+)", version)
+            minimum = (18, 0) if name == "node" else (3, 9)
+            if not m or (int(m.group(1)), int(m.group(2))) < minimum:
+                found, version = None, version + f" (below minimum {minimum[0]}.{minimum[1]})"
         rows.append({
             "tool": name, "installed": bool(found), "version": version,
             "path": found or "", "required": required, "why": why,

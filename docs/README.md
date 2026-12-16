@@ -6,7 +6,7 @@ Every document in this pack, by the question it answers.
 
 - [../README.md](../README.md) — what this is, 60-second install,
   quickstart, full Bahasa Indonesia section.
-- [../CHEATSHEET.md](../CHEATSHEET.md) — every trigger (EN+ID), mode,
+- [../CHEATSHEET.md](../CHEATSHEET.md) — main triggers (EN+ID), modes,
   and phase owner on one page.
 - [../WALKTHROUGH.md](../WALKTHROUGH.md) — one short request, end to
   end, with the artifacts each phase produces.

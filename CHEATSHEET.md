@@ -1,6 +1,6 @@
 # Cheat Sheet — Coding Muse AI
 
-One page. Every trigger, mode, and phase owner. English and Indonesian work.
+One page. Main triggers, modes, and phase owners. English and Indonesian work.
 
 ## Install (copy, paste to Muse)
 

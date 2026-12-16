@@ -17,16 +17,22 @@
 # skipped (idempotent). One tool failing does not stop the rest.
 set -u
 
-MODE="ask"
+MODE="ask"; MODE_SET=""
+set_mode() {
+  if [ -n "$MODE_SET" ] && [ "$MODE" != "$1" ]; then
+    echo "Conflicting modes: --$MODE and --$1 (pick one)" >&2; exit 2
+  fi
+  MODE="$1"; MODE_SET=1
+}
 for arg in "$@"; do
   case "$arg" in
-    --yes|-y) MODE="yes" ;;
-    --check) MODE="check" ;;
-    --dry-run) MODE="dry-run" ;;
+    --yes|-y) set_mode "yes" ;;
+    --check) set_mode "check" ;;
+    --dry-run) set_mode "dry-run" ;;
     --help|-h)
       sed -n '2,20p' "$0" | sed 's/^# \{0,1\}//'
       exit 0 ;;
-    *) echo "Unknown option: $arg (try --help)"; exit 2 ;;
+    *) echo "Unknown option: $arg (try --help)" >&2; exit 2 ;;
   esac
 done
 
@@ -110,9 +116,10 @@ case "$PLATFORM" in
   macos)
     if ! command -v brew >/dev/null 2>&1; then
       echo
-      echo "Homebrew is not installed. Install it first (official one-liner):"
-      echo '  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"'
-      echo "Then re-run this script. For make/clang, Xcode Command Line Tools also work:"
+      echo "Homebrew is not installed. Install it from the official site"
+      echo "https://brew.sh after reading what it does (never pipe a"
+      echo "download straight into a shell unread), then re-run this script."
+      echo "For make/clang, Xcode Command Line Tools also work:"
       echo "  xcode-select --install"
       exit 1
     fi
@@ -141,7 +148,8 @@ case "$PLATFORM" in
     echo "curl ships with modern Windows. For make/build tools, use WSL"
     echo "(wsl --install) and re-run this script inside Ubuntu, or install"
     echo "Visual Studio Build Tools if you compile native code."
-    exit 0
+    if [ "$MODE" = "dry-run" ]; then echo "Dry run — nothing was executed."; exit 0; fi
+    exit 1
     ;;
   *)
     echo
@@ -170,14 +178,17 @@ fi
 FAILED=""
 if [ "$PLATFORM" = "debian" ] || [ "$PLATFORM" = "wsl" ]; then
   echo "Running: sudo apt-get update"
-  sudo apt-get update || echo "apt-get update failed; trying installs anyway."
+  if ! sudo DEBIAN_FRONTEND=noninteractive apt-get update; then
+    echo "apt-get update failed; stopping instead of installing from a stale index." >&2
+    exit 1
+  fi
 fi
 for p in $PKGS; do
   echo "Installing $p ..."
   if [ "$PLATFORM" = "macos" ]; then
     brew install "$p" || FAILED="$FAILED $p"
   else
-    sudo apt-get install -y "$p" || FAILED="$FAILED $p"
+    sudo DEBIAN_FRONTEND=noninteractive apt-get install -y "$p" || FAILED="$FAILED $p"
   fi
 done
 

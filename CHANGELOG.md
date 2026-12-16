@@ -1,4 +1,14 @@
 # Changelog
+## 0.4.3 — 2026-12-16
+- Gap hunt with installed skills (security-audit, security-review,
+  requesting-code-review, verification-before-completion,
+  systematic-debugging, ponytail, karpathy-guidelines, humanizer);
+  see GAP-HUNT.md. Fixed: prompt-injection trust boundary + secret
+  redaction guards, validator exact skill set/templates/extra keys/
+  secret scan/anchors, eval YAML check, bootstrap conflicting flags
+  and exit codes, doctor broken/ancient tool detection, depth-mode
+  triggers in router description, honest SECURITY/FAQ bootstrap
+  wording, tie-breaks. Owner action: point CI at tests/run.sh.
 ## 0.4.2 — 2026-12-16
 - External audit (Claude) reviewed claim by claim; see
   CLAUDE-AUDIT-REVIEW.md. Accepted: fix invalid YAML frontmatter in

@@ -48,6 +48,17 @@ def main(argv):
         if not m:
             errors.append(f"{p.parent.name}: missing frontmatter")
             continue
+        try:
+            import yaml as _yaml
+            _yaml.safe_load(m.group(1))
+        except ImportError:
+            for _line in m.group(1).splitlines():
+                _m = re.match(r"^(name|description):\s*(.*)$", _line)
+                if _m and not _m.group(2).startswith(('"', "'")) and (
+                        ": " in _m.group(2) or " #" in _m.group(2)):
+                    errors.append(f"{p.parent.name}: frontmatter not valid YAML (unquoted ': ')")
+        except Exception:
+            errors.append(f"{p.parent.name}: frontmatter not valid YAML")
         name = re.search(r"^name:\s*(\S+)", m.group(1), re.M)
         desc = re.search(r"^description:\s*(.+)", m.group(1), re.M)
         if not name or name.group(1) != p.parent.name:
@@ -106,6 +117,8 @@ def main(argv):
     if len(set(versions.values())) != 1 or None in versions.values():
         errors.append(f"version mismatch: {versions}")
 
+    if len(list((ROOT / "templates").glob("*.md"))) < 11:
+        errors.append("templates missing: expected at least 11")
     missing = [r for r in REQUIRED if not (ROOT / r).exists()]
     errors += [f"missing {r}" for r in missing]
 

@@ -66,7 +66,7 @@ claimed. This pack cannot bypass Muse's own platform or safety limits.
 ## Does it send my code anywhere?
 No. The pack is Markdown skills, templates, and small local scripts
 (validator, eval, tool doctor/bootstrap) you can read before running.
-It contains no telemetry, no network calls, and no secret handling. See
+Skills/templates contain no telemetry and handle no secrets; the optional bootstrap script calls your OS package manager (network, sudo on Linux) only when you run it. See
 [SECURITY.md](SECURITY.md).
 
 ---

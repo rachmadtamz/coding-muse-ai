@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Run every local check: unit tests, validator, eval, shell syntax.
-# CI runs the same commands; nothing here installs anything.
+# Nothing here installs anything. CI should run this same script
+# (see GAP-HUNT.md: workflow update is owner-pasted).
 set -eu
 cd "$(dirname "$0")/.."
 python3 -m unittest discover -s tests -v

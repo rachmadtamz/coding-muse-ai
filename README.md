@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.2-blue)
+![version](https://img.shields.io/badge/version-0.4.3-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,13 +8,13 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.2 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.3 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
 **What:** the complete coding lifecycle for [Muse](https://muse.ai) —
 brainstorm, align, spec, plan, architecture, build, debug, review, ship,
-incident — as nine non-conflicting skills distilled from six popular
+incident — as nine skills with one owner per phase distilled from six popular
 agent-coding projects. **For whom:** anyone who codes with Muse and wants
 maximum depth without installing hundreds of overlapping skills.
 **Difference:** one owner per phase, depth modes that scale instead of
@@ -45,7 +45,7 @@ Meta but not yet tested against this repo.
 [FAQ](FAQ.md) · [Bahasa Indonesia](#bahasa-indonesia)
 
 A coding skill pack for [Muse](https://muse.ai) that distils the best
-side of six popular agent-coding projects into nine non-conflicting skills:
+side of six popular agent-coding projects into nine skills with one owner per phase:
 align, plan, architect, build, simplify, debug, review, ship — with depth
 modes (quick / standard / deep / max) that scale to the task instead of
 capping it. Small task, small ceremony; big task, as deep as the result
@@ -157,7 +157,7 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
   Python, Rust/Go, and web project examples.
 - [RELEASE-v0.4.0.md](RELEASE-v0.4.0.md) — paste-ready release notes,
   repository description, and topics for the owner.
-- [CHEATSHEET.md](CHEATSHEET.md) — every trigger and mode on one page.
+- [CHEATSHEET.md](CHEATSHEET.md) — main triggers and modes on one page.
 - [WALKTHROUGH.md](WALKTHROUGH.md) — one request, end to end.
 - [FAQ.md](FAQ.md) — install help, conflicts, update, uninstall.
 - [SECURITY.md](SECURITY.md) — no telemetry, no secrets, how to report.

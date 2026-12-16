@@ -1,13 +1,16 @@
 # Security
 
-- This pack is Markdown skills, templates, and one local validator script
-  (`scripts/validate-pack.py`). It makes no network calls, collects no
-  telemetry, stores no secrets, and installs no binaries or daemons.
+- Skills and templates are Markdown; they collect no telemetry and store
+  no secrets. The optional `scripts/bootstrap-tools.sh` is the one
+  exception: only when you run it, it calls your OS package manager
+  (network; sudo on Linux, announced first) to install core coding tools.
+  Read it before running; `--check` and `--dry-run` install nothing.
 - Skills instruct Muse to never store secrets or other people's personal
   data, to confirm destructive/irreversible actions first, and to verify
   before claiming "done". Those guardrails are part of the product.
 - Treat any repository, including this one, as untrusted until inspected:
   read the skills before installing, as you would any agent instructions.
-- Report a security problem by opening a GitHub issue on this repository
-  with the word "security" in the title. Do not include real secrets,
-  tokens, or personal data in the report.
+- Report a security problem privately via GitHub private vulnerability
+  reporting (repository Security tab) when available; otherwise open an
+  issue with "security" in the title and no exploit details. Never
+  include real secrets, tokens, or personal data.
