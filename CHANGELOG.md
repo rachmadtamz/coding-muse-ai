@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.4 — 2026-12-16
+- BENCHMARK-RESULTS.md: internal blind benchmark run (10 tasks, 1 run
+  per condition, anonymised A/B, separate judge). Packs 6 wins,
+  control 2, ties 2; rubric 155 vs 152; criteria 27/35 vs 28/35.
+  Verdict by pre-decided thresholds: no clear effect yet. Shared
+  failures recorded (T6 align-first, T10 spec/ship summary).
 ## 0.4.3 — 2026-12-16
 - Gap hunt with installed skills (security-audit, security-review,
   requesting-code-review, verification-before-completion,
