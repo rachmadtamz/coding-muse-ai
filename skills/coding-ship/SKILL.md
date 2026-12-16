@@ -1,6 +1,6 @@
 ---
 name: coding-ship
-description: Observability, monitoring, alerting, logs, incident and hotfix response, ship, release, rollback, retrospective. Verify with evidence and learn. Use when finishing a branch, opening a PR, releasing, or when the user says "ship", "rilis", "release", "buat PR", "selesai, kirim", "retrospektif", "retro", "observability", "monitoring", "incident", "insiden", "hotfix", "rollback". Done means proven.
+description: Ship, release, changelog, verify before shipping. Observability, monitoring, incident and hotfix response, rollback, retrospective. Verify with evidence and learn. Use when finishing a branch, opening a PR, releasing, or when the user says "ship", "rilis", "release", "buat PR", "selesai, kirim", "retrospektif", "retro", "observability", "monitoring", "incident", "insiden", "hotfix", "rollback". Done means proven.
 ---
 
 # Coding Ship
