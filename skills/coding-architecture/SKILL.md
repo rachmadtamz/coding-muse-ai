@@ -58,3 +58,18 @@ step, then remove the old. Deprecation is a contract: announce, provide
 the replacement and a codemod or guide, set a removal date, measure
 remaining users, then delete. Data migrations are rehearsed on a copy and
 are reversible or explicitly accepted as not.
+
+## Complexity, evolvability, reversibility
+
+- Choose data structures and algorithms by measured complexity at real
+  scale: state expected n, growth, and the Big-O of the hot paths; a
+  structure that's elegant at n=100 and quadratic at n=1,000,000 is a bug
+  scheduled for later.
+- Design for evolvability: seams where change is likely, boring stability
+  where it isn't. Every boundary states its contract and failure behaviour.
+- Classify decisions reversible vs irreversible. Reversible: decide fast,
+  measure, adjust. Irreversible (data formats, public APIs, migrations):
+  tournament + ADR + prototype before committing.
+- Threat-model the architecture (`templates/threat-model.md`): assets,
+  trust boundaries, attacker capabilities, abuse cases — designed in, not
+  reviewed in afterwards.

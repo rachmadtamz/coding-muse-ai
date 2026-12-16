@@ -56,3 +56,14 @@ public APIs get examples, decisions get ADRs, user-facing changes get
 changelog entries. Write for the next engineer in fresh context — the
 commands, the gotchas, the why. Stale docs are bugs; fix them in the same
 change that made them stale.
+
+## Layered test strategy and invariants
+
+Match the test weapon to the risk: unit for logic, integration for seams,
+property-based for invariants over input spaces (round-trips, ordering,
+conservation), fuzz for parsers and untrusted input, mutation testing
+sparingly to audit whether tests actually catch faults. State invariants
+explicitly — contracts at module boundaries, idempotency keys on retried
+operations, exactly-once claims proven or downgraded to at-least-once with
+deduplication. Concurrency is designed: ownership of shared state, lock
+ordering, race-free by construction where possible, stress-tested where not.

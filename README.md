@@ -2,7 +2,7 @@
 
 *One install, nine coding skills, no artificial caps. "100x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.2.0 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.0 — see [CHANGELOG.md](CHANGELOG.md).
 
 A coding skill pack for [Muse](https://muse.ai) that distils the best
 side of six popular agent-coding projects into nine non-conflicting skills:
@@ -56,6 +56,25 @@ Repository: https://github.com/rachmadtamz/coding-muse-ai
 2. Try it: "mode max, bangun fitur X" for full depth, or just describe the
    coding task — the router picks the phase and depth.
 
+## How it thinks harder (v0.3.0)
+
+- **Hypothesis tournaments**: competing approaches scored on explicit
+  criteria, cheapest discriminating experiment run, winner proven, losers
+  recorded.
+- **First principles + riskiest assumption first** in align; critical path
+  and fastest proof of value in plan.
+- **Complexity-aware architecture**: data structures chosen by Big-O at
+  real scale, reversible vs irreversible decisions, threat modeling.
+- **Layered testing**: unit, integration, property-based, fuzz, mutation
+  where each pays; invariants, idempotency, concurrency by design.
+- **Measured simplicity**: complexity and coupling numbers, delete before
+  adding, capability proven unchanged.
+- **Adversarial review panel**: correctness, security, performance,
+  concurrency, data, UX/API lenses with concrete attack scenarios;
+  "fast" only with a benchmark report.
+- **Effort by stakes × uncertainty**, stopping only on proven criteria —
+  never on fatigue or round numbers.
+
 ## Modes
 
 - `quick` small and clear: act, verify, report.
@@ -68,7 +87,8 @@ Repository: https://github.com/rachmadtamz/coding-muse-ai
 
 - `scripts/validate-pack.py` — validates frontmatter, internal links,
   placeholders, and measures pack size. Run: `python3 scripts/validate-pack.py`
-- `templates/` — spec, plan/STATE, ADR, glossary, review, ship report, incident, migration.
+- `templates/` — spec, plan/STATE, ADR, glossary, review, ship report, incident, migration,
+  hypothesis tournament, threat model, benchmark report.
 - [WORKFLOW-COVERAGE.md](WORKFLOW-COVERAGE.md) — every coding phase mapped to its owner skill: brainstorm to incident.
 - `docs/muse-tools.md` — how each phase maps to Muse tools.
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.

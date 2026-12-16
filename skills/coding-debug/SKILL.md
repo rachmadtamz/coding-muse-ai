@@ -33,3 +33,14 @@ A fix without a reproduction is a guess. Earn the right to fix.
   profile, don't guess. Report numbers, not adjectives.
 - Stuck after honest loops: say what was ruled out, what remains unknown,
   and the next cheapest experiment. Bad news early beats surprises later.
+
+## Competing hypotheses, cheapest discriminator
+
+Rank hypotheses by probability × cost-to-test, then run the cheapest
+experiment that discriminates between the top contenders — not the test
+that merely confirms the favourite. Bisect ruthlessly: code history
+(git bisect), input space, data, environment, time. Instrument before
+guessing: structured logs, traces, and counters at the seam where reality
+diverges, with the observation that would kill each hypothesis written
+down before running it. A hypothesis that survives a discriminating test
+earns belief; one that was never at risk earns none.

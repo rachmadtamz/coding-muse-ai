@@ -35,3 +35,13 @@ The smallest change that fully solves the problem. Nothing speculative.
 
 Simple is not simplistic. Depth where the domain is deep, plain where it
 isn't. The goal is maximum result per unit of complexity — at any scale.
+
+## Measured simplicity
+
+Simplicity is measurable, not a vibe: cyclomatic complexity of hot
+functions, coupling between modules, lines and concepts a newcomer must
+hold to make a change, number of moving parts per user-visible behaviour.
+Delete before adding — every addition first asks what it replaces.
+Prove simplicity didn't cost capability: same acceptance tests, same
+benchmarks, fewer concepts. If a simpler shape loses a material
+capability, it's not simple, it's smaller — say so and keep the capability.

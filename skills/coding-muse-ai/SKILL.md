@@ -1,6 +1,6 @@
 ---
 name: coding-muse-ai
-description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "maksimalkan", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts.
+description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts.
 ---
 
 # Coding Muse AI — Router
@@ -38,7 +38,7 @@ goal, and the report stays clear about what was done and proven.
 - `quick` — small, clear, low-risk: act, verify, report. No ceremony.
 - `standard` — normal feature/bugfix: align briefly, plan, build with tests, review own diff.
 - `deep` — large or risky: research primary sources, written spec/plan, architecture review, adversarial review.
-- `max` — "mode max", "gas penuh", "100x", "maksimalkan": everything deep does, plus parallel subagents on independent tracks, review panel, eval before/after, iterate until success criteria are proven. Never stop at "good enough" while a material improvement is reachable.
+- `max` — "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark": everything deep does, plus parallel subagents on independent tracks, review panel, eval before/after, iterate until success criteria are proven. Never stop at "good enough" while a material improvement is reachable.
 
 Pick depth from complexity × stakes automatically; the user can force any mode.
 A mode stays on until switched off; confirm switches in one line.
@@ -73,3 +73,32 @@ re-derive them. Context rot is the enemy: summarize state before it bloats.
 Compatible by design: that pack owns output style and memory
 (`muse-lean`, `muse-focus`, `muse-memory`); this pack owns the coding
 lifecycle. Neither duplicates the other; both work alone.
+
+## Hypothesis tournament (deep/max)
+
+For any decision with real uncertainty — approach, architecture, root
+cause, algorithm — run competing hypotheses instead of committing to the
+first plausible one:
+1. Generate genuinely different candidates (not renames of one idea).
+2. Score each on explicit criteria: correctness evidence, cost, risk,
+   reversibility, blast radius, time to proof.
+3. Design the cheapest discriminating experiment for the top contenders
+   and run it; evidence eliminates, opinion doesn't.
+4. Winner is proven, losers and why they lost are recorded (ADR/STATE) so
+   the next session doesn't re-litigate.
+Template: `templates/hypothesis-tournament.md`.
+
+## Effort allocation and stopping
+
+Spend effort where stakes × uncertainty is highest; starve the rest.
+Iterate while a material improvement is reachable and unproven criteria
+remain. Stop when success criteria are proven, marginal gains fall below
+their risk, or the user says stop — never from fatigue, habit, or a
+round number of attempts. State which stopping condition fired.
+
+## Synthesis of parallel work
+
+Subagent results are claims, not facts. Cross-verify: re-run their checks,
+diff their artifacts against the brief, look for contradictions between
+tracks, and integrate only what survives. The coordinator owns the merged
+result and can name the evidence for every part.

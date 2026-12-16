@@ -1,4 +1,17 @@
 # Changelog
+## 0.3.0 — 2026-12-16
+- Intelligence upgrade: hypothesis tournaments, effort allocation and
+  stopping rules, parallel synthesis with cross-verification (router);
+  first-principles decomposition and riskiest-assumption mapping (align);
+  critical path, risk/mitigation, spikes, fastest proof (plan);
+  complexity-aware architecture, evolvability, reversibility, threat
+  modeling (architecture); layered test strategy, invariants, idempotency,
+  concurrency (build); measured simplicity (simple); competing hypotheses
+  and cheapest discriminator (debug); adversarial multi-lens panel with
+  benchmark-gated performance claims (review); layered verification, safe
+  rollout/rollback, learning loop (ship). New templates:
+  hypothesis-tournament, threat-model, benchmark-report. "1000x" names the
+  ambition, not a measured multiplier.
 ## 0.2.0 — 2026-12-16
 - Workflow coverage audit: added brainstorm, research/discovery, project
   setup, refactor/code health, QA matrix, security pass, performance pass,

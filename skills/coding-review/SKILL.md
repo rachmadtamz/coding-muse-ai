@@ -75,3 +75,16 @@ types, security and dependency scans, performance budgets. Red pipeline
 blocks merge; flaky pipeline gets fixed like a product bug. Deploy is
 automated, observable, and reversible — a pipeline nobody trusts is
 decoration.
+
+## Adversarial panel, real attacks, measured claims
+
+Deep/max review runs independent lenses, each with an attack checklist:
+correctness (boundaries, nulls, ordering), security (injection, authz
+gaps, secret leakage, supply chain), performance (hot-path complexity,
+N+1, unbounded growth), concurrency (races, deadlocks, retry storms),
+data (loss, duplication, migration safety), UX/API (breaking contracts,
+error semantics). Every finding ships a concrete scenario: input, state,
+wrong outcome. "Fast" is a benchmark (`templates/benchmark-report.md`:
+workload, environment, before/after percentiles) or it is not claimed.
+Reviewers who only praise are replaced; the panel's job is to break it
+here so users can't break it there.

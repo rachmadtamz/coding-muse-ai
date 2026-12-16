@@ -53,3 +53,15 @@ through expedited review, with the regression test and the full fix
 following immediately after. Every incident ends in a blameless
 postmortem: timeline, root cause, what detection missed, action items
 with owners — fed back into tests, alerts, and this workflow.
+
+## Layered verification, safe rollout, learning loop
+
+Verify in layers, each catching what the previous can't: automated checks,
+spec walkthrough, adversarial review, real-environment QA, canary metrics.
+Roll out reversibly: flags, staged exposure, migration order, rollback
+rehearsed before it is needed — rollback that was never tested is a hope.
+Observability must prove health, not just report activity: success
+criteria as live metrics with alerts on user-felt symptoms. Every ship
+feeds the learning loop: lessons, failed hypotheses, and new checks become
+memory entries or skill updates, dated, so the system compounds instead of
+repeating.

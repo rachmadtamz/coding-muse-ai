@@ -54,3 +54,15 @@ conventions (style, commit format, what not to touch). Detect the existing
 stack and conventions before choosing tools; never fight the repo's grain
 without an ADR. Context is engineered, not hoped for: heavy research and
 planning go to fresh-context subagents, the main session holds decisions.
+
+## Critical path, risk, fastest proof
+
+- Draw the ticket graph's critical path: the longest dependency chain sets
+  the floor on delivery time; everything off it has slack. Protect the
+  critical path first; parallelise around it.
+- Every ticket carries its top risk and mitigation. The largest unknown
+  gets a spike (timeboxed experiment with a written answer) before the
+  tickets that depend on it are estimated.
+- Sequence for fastest proof of value: the earliest slice should prove the
+  riskiest value assumption end to end, not the easiest feature. If the
+  proof fails, the plan pivots while pivoting is still cheap.

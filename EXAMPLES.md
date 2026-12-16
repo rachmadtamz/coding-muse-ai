@@ -44,3 +44,10 @@ success criterion is proven. Steps and length scale to the work.
 ## Quick (small task stays small)
 "Ganti label tombol jadi Simpan." -> changed, test run, one-line report.
 No spec, no ceremony.
+
+## Hypothesis tournament (deep/max decision)
+"Cache di mana?" -> candidates in-process LRU vs Redis vs CDN edge scored
+on latency, invalidation risk, ops cost, reversibility. Cheapest
+discriminator: prototype LRU behind the real interface, measure hit rate
+and p95 on production-shaped traffic for one day. Evidence picks the
+winner; losers and reasons recorded in the ADR.

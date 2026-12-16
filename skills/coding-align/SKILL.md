@@ -59,3 +59,14 @@ Unknowns that change the design get researched before they get guessed:
 primary sources (official docs, source code, specs), prior art, and what
 users actually do. Capture findings with citations in the spec or STATE
 file. Timebox spikes: a research question, a deadline, a written answer.
+
+## First-principles decomposition
+
+Strip the request to primitives: what outcome, for whom, under what hard
+constraints (physics, law, money, time, existing systems)? Rebuild the
+solution space from those primitives before borrowing patterns — patterns
+inherit other people's constraints. Then map assumptions: list each with
+its blast radius if wrong, attack the riskiest assumption first, and ask
+the highest-information question available — the one whose answer changes
+the most downstream decisions. Success is defined measurably before
+building: metric, threshold, and how it will be observed.
