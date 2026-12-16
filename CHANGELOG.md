@@ -1,4 +1,10 @@
 # Changelog
+## 0.3.1 — 2026-12-16
+- User-side audit release: 60-seconds README with install prompt at top,
+  quickstart table, CHEATSHEET.md, WALKTHROUGH.md, FAQ.md (EN+ID),
+  SECURITY.md, full Bahasa Indonesia README section, CI workflow running
+  validate-pack, issue templates, badges. No skill behaviour changed;
+  triggers unchanged. See USER-AUDIT.md.
 ## 0.3.0 — 2026-12-16
 - Intelligence upgrade: hypothesis tournaments, effort allocation and
   stopping rules, parallel synthesis with cross-verification (router);

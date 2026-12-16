@@ -1,8 +1,40 @@
 # Coding Muse AI
 
-*One install, nine coding skills, no artificial caps. "100x" names the ambition and the max mode, not a measured multiplier.*
+![version](https://img.shields.io/badge/version-0.3.1-blue)
+![skills](https://img.shields.io/badge/skills-9-green)
+![license](https://img.shields.io/badge/license-MIT-lightgrey)
+![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
 
-Version 0.3.0 — see [CHANGELOG.md](CHANGELOG.md).
+*One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
+
+Version 0.3.1 — see [CHANGELOG.md](CHANGELOG.md).
+
+## 60 seconds
+
+**What:** the complete coding lifecycle for [Muse](https://muse.ai) —
+brainstorm, align, spec, plan, architecture, build, debug, review, ship,
+incident — as nine non-conflicting skills distilled from six popular
+agent-coding projects. **For whom:** anyone who codes with Muse and wants
+maximum depth without installing hundreds of overlapping skills.
+**Difference:** one owner per phase, depth modes that scale instead of
+caps that shrink, hypothesis tournaments and adversarial review in max
+mode, evidence before "done".
+
+**Install — copy this to Muse:**
+
+> Install this skill pack: https://github.com/rachmadtamz/coding-muse-ai
+> Then verify all 9 skills are active: coding-muse-ai, coding-align,
+> coding-plan, coding-architecture, coding-build, coding-simple,
+> coding-debug, coding-review, coding-ship.
+
+> Instal paket skill ini: https://github.com/rachmadtamz/coding-muse-ai
+> Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
+> coding-plan, coding-architecture, coding-build, coding-simple,
+> coding-debug, coding-review, coding-ship.
+
+**First try:** "Mode max, bangun fitur X sampai terbukti jalan." ·
+[Cheat sheet](CHEATSHEET.md) · [Walkthrough](WALKTHROUGH.md) ·
+[FAQ](FAQ.md) · [Bahasa Indonesia](#bahasa-indonesia)
 
 A coding skill pack for [Muse](https://muse.ai) that distils the best
 side of six popular agent-coding projects into nine non-conflicting skills:
@@ -35,27 +67,6 @@ not claim to bypass Muse's own platform or safety limits.
 | `coding-review` | Two-axis review, adversarial panel, real QA, destructive guard | gstack, mattpocock/skills, superpowers, BMAD |
 | `coding-ship` | Verify against spec, PR with evidence, release, retro/learn | gstack, GSD, BMAD, superpowers |
 
-## Install in Muse
-
-Repository: https://github.com/rachmadtamz/coding-muse-ai
-
-1. Open [Muse](https://muse.ai) and send this ready-to-copy prompt:
-
-   > Install this skill pack: https://github.com/rachmadtamz/coding-muse-ai
-   > Then verify all 9 skills are active: coding-muse-ai, coding-align,
-   > coding-plan, coding-architecture, coding-build, coding-simple,
-   > coding-debug, coding-review, coding-ship.
-
-   Indonesian:
-
-   > Instal paket skill ini: https://github.com/rachmadtamz/coding-muse-ai
-   > Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
-   > coding-plan, coding-architecture, coding-build, coding-simple,
-   > coding-debug, coding-review, coding-ship.
-
-2. Try it: "mode max, bangun fitur X" for full depth, or just describe the
-   coding task — the router picks the phase and depth.
-
 ## How it thinks harder (v0.3.0)
 
 - **Hypothesis tournaments**: competing approaches scored on explicit
@@ -75,6 +86,22 @@ Repository: https://github.com/rachmadtamz/coding-muse-ai
 - **Effort by stakes × uncertainty**, stopping only on proven criteria —
   never on fatigue or round numbers.
 
+## Quickstart — say this, expect that
+
+| You say | Mode/phase | Muse does |
+|---|---|---|
+| "Ganti label tombol jadi Simpan." | quick | Changes it, runs the test, one-line report |
+| "Bangun fitur ekspor CSV." | standard | Brief align, plan, TDD vertical slice, self-review |
+| "Desain ulang arsitektur pembayaran." | deep | Research, spec, architecture review, adversarial panel |
+| "Mode max: bangun platform X." | max | Parallel subagents, hypothesis tournament, eval, iterate until proven |
+| "Uji ide ini dulu: ..." | align | Grills framing, fixes shared language before code |
+| "Kenapa error ini?" + stack trace | debug | Reproduces first, root cause with evidence, regression test |
+| "Review diff ini secara adversarial." | review | Multi-lens panel, concrete attack scenarios, QA |
+| "Selesai, kirim." | ship | Verifies against spec, PR with evidence, rollback noted |
+
+Full trigger list: [CHEATSHEET.md](CHEATSHEET.md). End-to-end example:
+[WALKTHROUGH.md](WALKTHROUGH.md).
+
 ## Modes
 
 - `quick` small and clear: act, verify, report.
@@ -92,6 +119,10 @@ Repository: https://github.com/rachmadtamz/coding-muse-ai
 - [WORKFLOW-COVERAGE.md](WORKFLOW-COVERAGE.md) — every coding phase mapped to its owner skill: brainstorm to incident.
 - `docs/muse-tools.md` — how each phase maps to Muse tools.
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.
+- [CHEATSHEET.md](CHEATSHEET.md) — every trigger and mode on one page.
+- [WALKTHROUGH.md](WALKTHROUGH.md) — one request, end to end.
+- [FAQ.md](FAQ.md) — install help, conflicts, update, uninstall.
+- [SECURITY.md](SECURITY.md) — no telemetry, no secrets, how to report.
 - [EVAL.md](EVAL.md) — evaluation plan; [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) — measured results.
 
 ## With Efisiensi Muse AI
@@ -111,13 +142,41 @@ benchmarks. Attribution and licenses: [ATTRIBUTION.md](ATTRIBUTION.md).
 
 ---
 
-## Ringkasan Bahasa Indonesia
+## Bahasa Indonesia
 
-Coding Muse AI adalah paket skill coding khusus Muse: gabungan intisari
-terbaik mattpocock/skills, superpowers, ponytail, gstack, BMAD, dan GSD
-menjadi 9 skill tanpa tabrakan dan tanpa batas buatan. Mode kedalaman
-quick/standard/deep/max menyesuaikan besar tugas; mode max memakai
-subagent paralel, review adversarial, dan iterasi sampai terbukti.
-"100x" adalah nama ambisi/mode, bukan pengali terukur. Instal dengan
-mengirim link repo ini ke Muse dan minta instalasi, lalu verifikasi
-9 skill aktif.
+Coding Muse AI adalah paket skill coding khusus [Muse](https://muse.ai):
+gabungan intisari terbaik enam proyek coding agent — mattpocock/skills,
+superpowers, ponytail, gstack, BMAD, dan GSD — menjadi 9 skill tanpa
+tabrakan dan tanpa batas buatan. Satu skill pemilik tiap fase: brainstorm
+dan align, spec dan perencanaan, arsitektur, build dengan TDD,
+kesederhanaan, debugging, review adversarial, ship dan incident.
+
+**Instalasi satu langkah** — kirim ke Muse:
+
+> Instal paket skill ini: https://github.com/rachmadtamz/coding-muse-ai
+> Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
+> coding-plan, coding-architecture, coding-build, coding-simple,
+> coding-debug, coding-review, coding-ship.
+
+**Mode kedalaman** menyesuaikan besar tugas, bukan membatasinya:
+`quick` untuk tugas kecil, `standard` untuk fitur/bug biasa, `deep` untuk
+yang besar/berisiko, dan `max` ("mode max", "gas penuh", "1000x",
+"maksimalkan") untuk kedalaman penuh: subagent paralel, turnamen
+hipotesis, panel review adversarial, dan iterasi sampai kriteria sukses
+terbukti. Permintaan singkat bukan plafon: Muse bekerja sedalam dan
+seluas yang tujuanmu layak dapatkan, tetap terarah dan jelas.
+
+**Coba pertama kali:** "Mode max, bangun fitur X sampai terbukti jalan."
+Daftar pemicu lengkap ada di [CHEATSHEET.md](CHEATSHEET.md), contoh utuh
+di [WALKTHROUGH.md](WALKTHROUGH.md), tanya jawab di [FAQ.md](FAQ.md).
+
+**Bahasa pemrograman:** semua. Paket ini workflow, bukan framework;
+Muse menyesuaikan tes dan tool ke bahasa proyekmu.
+
+**Jujur soal klaim:** "1000x" adalah nama ambisi dan mode, bukan pengali
+terukur. Angka terukur ada di
+[ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) dan
+[AUDIT-RESULTS.md](AUDIT-RESULTS.md). Paket ini tidak bisa dan tidak
+mengklaim bisa melewati batas platform/keamanan Muse. Pagar yang tetap:
+secret tidak disimpan, tindakan destruktif dikonfirmasi, "selesai" wajib
+terverifikasi.
