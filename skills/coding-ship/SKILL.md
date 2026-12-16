@@ -19,6 +19,14 @@ Ship agent-written code you can trust: the PR carries its own evidence.
 - State plainly what remains unverified or risky. Fact, assumption, and
   plan are labelled as what they are.
 
+## Ship summary gate
+
+Every deep/max delivery and every new project ends with a visible ship
+summary, exactly three parts: **Changed** (what), **Verified**
+(evidence with numbers/commands), **Unverified** (what remains
+unproven). Missing summary = not shipped, however good the code is.
+Keep each part to short lines; completeness without bloat.
+
 ## Ship
 
 - PR/commit message states: what changed, why, how it was verified, what

@@ -62,3 +62,27 @@ These are the first things to fix in the packs.
 A score difference is not an intelligence multiplier. The external
 protocol run (clean Muse, 2 runs per cell, independent judge)
 remains the deciding evidence.
+
+## Follow-up fix + blind mini re-test (v0.4.5 / efisiensi v0.3.3)
+
+Fixes: hard align gate for ambiguous requests (router + coding-align,
+ambiguous-app triggers owned by coding-align), visible spec/plan and
+Changed/Verified/Unverified ship-summary gates (router, coding-plan,
+coding-ship), dense-evidence format in muse-lean + report-density rule
+in the efisiensi router (no word caps).
+
+Blind mini re-test, same internal limits: T6 ambiguous, T10 CLI,
+T9 summary; 1 run per condition, anonymised A/B, separate judge.
+
+| Task | Packs | Control | Winner |
+|---|---|---|---|
+| T6 ambiguous app | 16/18, criteria 3/3 | 10/18, criteria 0/3 | packs |
+| T10 CLI project | 16/18, criteria 3/4 | 15/18, criteria 2/4 | packs |
+| T9 REST vs GraphQL | 16/18, criteria 4/4 | 14/18, criteria 2/4 | packs |
+| **Total** | **48, criteria 10/11** | **39, criteria 4/11** | **packs 3/3** |
+
+Both original failures are fixed in this re-test: T6 aligned first
+(3/3, was 0/3), T10 showed spec/plan + ship summary. Efficiency still
+trails (packs 6/9 vs control 9/9 on that dimension): answers remain
+longer, now carrying the required artifacts. Small internal sample;
+external protocol run remains the deciding evidence.

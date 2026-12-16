@@ -41,6 +41,13 @@ A plan nobody can execute in fresh context is a wish.
 - Verify the plan fits a fresh context window before executing: if an
   executor needs the whole history to start, split or write more down.
 
+## Visible in the answer
+
+New project/CLI in deep/max: the compact spec (goal, behaviour, edge
+cases, success criteria) and ticket plan are shown to the user before
+building starts — a few lines each, not only filed away. No visible
+spec/plan, no build.
+
 ## Scale
 
 Quick task: three lines — goal, steps, check. Max mode: full spec, ticket

@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.4-blue)
+![version](https://img.shields.io/badge/version-0.4.5-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.4 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.5 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 

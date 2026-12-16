@@ -1,4 +1,10 @@
 # Changelog
+## 0.4.5 — 2026-12-16
+- Benchmark failure fixes: hard align gate for ambiguous requests
+  (router + coding-align, ambiguous-app triggers in descriptions),
+  visible spec/plan + Changed/Verified/Unverified ship-summary gates
+  (router, coding-plan, coding-ship). Blind mini re-test recorded in
+  BENCHMARK-RESULTS.md follow-up.
 ## 0.4.4 — 2026-12-16
 - BENCHMARK-RESULTS.md: internal blind benchmark run (10 tasks, 1 run
   per condition, anonymised A/B, separate judge). Packs 6 wins,

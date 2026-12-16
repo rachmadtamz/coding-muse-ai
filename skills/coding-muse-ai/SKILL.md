@@ -46,6 +46,23 @@ Pick depth from complexity × stakes automatically; the user can force any mode.
 A mode stays on until switched off — "stop max", "normal mode", or
 "mode normal" switches max off; confirm switches in one line.
 
+## Hard gates (benchmark-proven failure points)
+
+1. **Align gate.** A request with no measurable success criteria, no
+   named users/data, or open scope ("buatkan aplikasi untuk...",
+   "bikin app...") stops at `coding-align` first. Ask the
+   highest-information question or state explicit assumptions plus a
+   continue/kill verdict and smallest first slice. Building before the
+   align gate passes is a failure, not speed — unless the user
+   explicitly says build now without questions ("langsung kerjakan",
+   "tanpa tanya"). Depth/max mode never waives this gate; it deepens
+   the alignment.
+2. **Visible artifacts gate.** A new project/CLI in deep/max mode
+   shows, in the answer itself: a compact spec + ticket plan before
+   building, and a ship summary at the end with exactly three parts —
+   Changed / Verified / Unverified. Artifacts buried in files the user
+   never sees do not count. Quick/small fixes keep the three-line form.
+
 ## Context engineering
 
 Heavy research, planning, and execution run in fresh-context subagents with
