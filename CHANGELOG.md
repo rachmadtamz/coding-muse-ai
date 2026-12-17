@@ -1,4 +1,14 @@
 # Changelog
+## 0.4.6 — 2026-12-17
+- Standard activation prompt added to README (EN + ID), CHEATSHEET, and
+  FAQ, from a real two-Muse install report: post-install offers varied
+  by agent (validator + eval / max / OFF in one, first-try suggestion
+  only in the other) and nothing was activated when the user picked
+  none. One copy-paste prompt now fixes the order — validator + eval
+  first, skills listed, automatic depth with max reserved for
+  large/risky work, no other scripts (including bootstrap) without
+  permission — plus an identical combined prompt for installing both
+  packs, mirrored in efisiensi-muse-ai. No skill behaviour changed.
 ## 0.4.5 — 2026-12-16
 - Benchmark failure fixes: hard align gate for ambiguous requests
   (router + coding-align, ambiguous-app triggers in descriptions),

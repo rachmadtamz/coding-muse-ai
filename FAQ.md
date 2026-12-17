@@ -9,7 +9,11 @@ modes and no artificial caps.
 Send Muse the install prompt in [README.md](README.md) or
 [CHEATSHEET.md](CHEATSHEET.md). Muse fetches the repo, installs the nine
 skills, and verifies they are active. No account, token, or payment needed;
-the repo is public.
+the repo is public. Then send the standard activation prompt from
+[README.md](README.md) ("After installing, say this"): it runs the
+validator + eval first, then sets automatic depth with max reserved for
+large/risky work. Installed is not activated — without that prompt
+nothing is verified and no mode is set.
 
 ## Install failed or skills are not active. What now?
 1. Check the URL is exactly `https://github.com/rachmadtamz/coding-muse-ai`.

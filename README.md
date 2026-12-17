@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.5-blue)
+![version](https://img.shields.io/badge/version-0.4.6-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.5 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.4.6 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -32,6 +32,29 @@ mode, evidence before "done".
 > Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
 > coding-plan, coding-architecture, coding-build, coding-simple,
 > coding-debug, coding-review, coding-ship.
+
+**After installing, say this (standard activation)** — installing only
+puts the skills in place; this prompt verifies them first, then sets
+how depth is picked:
+
+> Activate this pack: run its validator + eval and report the results
+> as they are. Verify all 9 skills are active and list them. Pick
+> coding depth automatically: quick for small tasks, standard/deep for
+> larger ones, max only for large/risky work or when I say "mode max"
+> / "gas penuh". Do not run any other script (including tool
+> bootstrap) without my permission.
+
+**Installing both this pack and efisiensi-muse-ai? Use this one
+instead:**
+
+> Activate both packs: run the efisiensi-muse-ai validator and the
+> coding-muse-ai validator + eval, and report the results as they are.
+> Then turn on lean mode + focus mode and save them as my standing
+> preference. Verify all 6 efisiensi skills and 9 coding skills are
+> active and list them. For coding, pick depth automatically: quick
+> for small tasks, standard/deep for larger ones, max only for
+> large/risky work or when I say "mode max" / "gas penuh". Do not run
+> any other script without my permission.
 
 Target platform: Meta's [Muse](https://muse.ai) personal agent.
 Using Muse Code instead? Clone this repo, then from its root run
@@ -196,6 +219,29 @@ kesederhanaan, debugging, review adversarial, ship dan incident.
 > Lalu verifikasi 9 skill aktif: coding-muse-ai, coding-align,
 > coding-plan, coding-architecture, coding-build, coding-simple,
 > coding-debug, coding-review, coding-ship.
+
+**Setelah instalasi, katakan ini (aktivasi baku)** — instalasi hanya
+memasang skill; prompt ini memverifikasi dulu, lalu mengatur cara
+kedalaman dipilih:
+
+> Aktifkan paket ini: jalankan validator dan eval-nya, laporkan
+> hasilnya apa adanya. Verifikasi 9 skill aktif, sebutkan daftarnya.
+> Pakai kedalaman coding otomatis: quick untuk tugas kecil,
+> standard/deep untuk tugas besar, mode max hanya untuk tugas
+> besar/berisiko atau saat saya bilang "mode max" / "gas penuh".
+> Jangan jalankan script lain (termasuk bootstrap tools) tanpa izin
+> saya.
+
+**Instal paket ini dan efisiensi-muse-ai sekaligus? Pakai yang ini:**
+
+> Aktifkan kedua paket: jalankan validator efisiensi-muse-ai serta
+> validator dan eval coding-muse-ai, laporkan hasilnya apa adanya.
+> Setelah itu nyalakan mode hemat + mode fokus dan simpan sebagai
+> preferensi tetap saya. Verifikasi 6 skill efisiensi dan 9 skill
+> coding aktif, sebutkan daftarnya. Untuk coding pakai kedalaman
+> otomatis: quick untuk tugas kecil, standard/deep untuk tugas besar,
+> mode max hanya untuk tugas besar/berisiko atau saat saya bilang
+> "mode max" / "gas penuh". Jangan jalankan script lain tanpa izin saya.
 
 **Mode kedalaman** menyesuaikan besar tugas, bukan membatasinya:
 `quick` untuk tugas kecil, `standard` untuk fitur/bug biasa, `deep` untuk

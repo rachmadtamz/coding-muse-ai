@@ -14,6 +14,18 @@ One page. Main triggers, modes, and phase owners. English and Indonesian work.
 > coding-plan, coding-architecture, coding-build, coding-simple,
 > coding-debug, coding-review, coding-ship.
 
+## Activate (copy, paste to Muse after installing)
+
+> Activate this pack: run its validator + eval and report the results
+> as they are. Verify all 9 skills are active and list them. Pick
+> coding depth automatically: quick for small tasks, standard/deep for
+> larger ones, max only for large/risky work or when I say "mode max"
+> / "gas penuh". Do not run any other script (including tool
+> bootstrap) without my permission.
+
+Both packs installed? Use the combined activation prompt in
+[README.md](README.md) instead — same text in both repos.
+
 ## Depth modes
 
 | Say | Mode | What happens |
