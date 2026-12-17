@@ -107,7 +107,8 @@ for rel in ["scripts/bootstrap-tools.sh", "scripts/check-tools.py",
             "scripts/eval-pack.py", "tests/test_scripts.py", "tests/run.sh",
             "docs/tools.md", "docs/README.md", "docs/languages.md",
             "LANGUAGE-TESTS.md", "CODE_OF_CONDUCT.md",
-            "BENCHMARK-PROTOCOL.md", "CLAUDE-AUDIT-REVIEW.md", "GAP-HUNT.md"]:
+            "BENCHMARK-PROTOCOL.md", "CLAUDE-AUDIT-REVIEW.md", "GAP-HUNT.md",
+            "assets/banner.svg", "RELEASE-v0.5.1.md"]:
     if not (root / rel).exists():
         errors.append(f"missing {rel}")
 print(f"skills: {len(skills)}")

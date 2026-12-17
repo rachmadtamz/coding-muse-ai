@@ -54,7 +54,9 @@ with Indonesian triggers; you can work in either language.
 ## How do I update?
 Ask Muse to reinstall from the same URL; new versions replace the old
 skills. Check [CHANGELOG.md](CHANGELOG.md) for what changed. Your project
-files and memory are untouched by an update.
+files and memory are untouched by an update. Copy-paste prompt:
+
+> "Update this pack to the latest version from https://github.com/rachmadtamz/coding-muse-ai, run its validator/eval, and report the version before and after."
 
 ## How do I uninstall?
 Ask Muse to remove the nine `coding-*` skills and validate the registry.
@@ -101,9 +103,12 @@ Zig, Nim/Crystal, HTML/CSS. Bahasa langka diriset dari dokumentasi
 resminya dulu, API tidak dikarang. Lensa adalah prinsip + tooling,
 bukan compiler bawaan.
 
-**Update/uninstall?** Instal ulang dari URL yang sama untuk update; minta
-Muse menghapus 9 skill `coding-*` untuk uninstall. Tidak ada binary,
-daemon, atau telemetri yang tertinggal.
+**Update?** Prompt siap tempel:
+
+> "Perbarui paket ini ke versi terbaru dari https://github.com/rachmadtamz/coding-muse-ai, jalankan validator/eval-nya, dan laporkan versi sebelum dan sesudah."
+
+**Uninstall?** Minta Muse menghapus 9 skill `coding-*`. Tidak ada
+binary, daemon, atau telemetri yang tertinggal.
 
 **Tools instal satu per satu?** Tidak. Satu perintah:
 `bash scripts/bootstrap-tools.sh --yes` memasang git, Node.js LTS,

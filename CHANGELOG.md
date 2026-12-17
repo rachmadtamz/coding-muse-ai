@@ -1,4 +1,18 @@
 # Changelog
+## 0.5.1 — 2026-12-17
+- Four-pack family guide in README (EN + ID): need -> pack table for
+  efisiensi (output style/focus/memory), coding (building software),
+  video (any kind of video), bug hunter (bug hunting / bug bounty),
+  with links to all four repos; one identical install-and-activate
+  prompt for all four packs (33 skills) in EN + ID; the older
+  two-pack prompt is now labelled subset-only.
+- assets/banner.svg (name, 9 skills, align -> plan -> build ->
+  review -> ship) shown at the top of the README; registered in the
+  validator inventory together with RELEASE-v0.5.1.md.
+- Copy-paste update prompt (EN + ID) in README and FAQ.
+- RELEASE-v0.5.1.md paste-ready notes (tag, title, body) covering
+  the v0.5.0 language lenses plus this release. Docs only; no skill
+  behaviour or trigger changed.
 ## 0.5.0 — 2026-12-17
 - Language lenses: docs/languages.md with detection map, idiom, AI
   traps, test strategy, and exact verify commands for Rust, Go,
