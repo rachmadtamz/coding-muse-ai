@@ -1,6 +1,6 @@
 # Coding Muse AI
 
-![version](https://img.shields.io/badge/version-0.4.6-blue)
+![version](https://img.shields.io/badge/version-0.5.0-blue)
 ![skills](https://img.shields.io/badge/skills-9-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 
 *One install, nine coding skills, no artificial caps. "1000x" names the ambition and the max mode, not a measured multiplier.*
 
-Version 0.4.6 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.5.0 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -64,6 +64,7 @@ Meta but not yet tested against this repo.
 
 **First try:** "Mode max, bangun fitur X sampai terbukti jalan." ·
 [Cheat sheet](CHEATSHEET.md) · [Walkthrough](WALKTHROUGH.md) ·
+[Language lenses](docs/languages.md) ·
 [Examples by language](EXAMPLES-LANGUAGES.md) ·
 [FAQ](FAQ.md) · [Bahasa Indonesia](#bahasa-indonesia)
 
@@ -133,6 +134,22 @@ not claim to bypass Muse's own platform or safety limits.
 Full trigger list: [CHEATSHEET.md](CHEATSHEET.md). End-to-end example:
 [WALKTHROUGH.md](WALKTHROUGH.md).
 
+## Language lenses (v0.5.0)
+
+Any language you name gets a dedicated lens from
+[docs/languages.md](docs/languages.md): detection from the repo
+manifest, idiomatic patterns, the traps AI-written code falls into in
+that language, test strategy, and the exact verify commands that gate
+shipping. Full lenses for Rust, Go, TypeScript/JavaScript, Python,
+Java, Kotlin, Swift, C, C++, C#, PHP, Ruby, Elixir/Erlang,
+Haskell/OCaml/F#, Scala, Dart/Flutter, R, Julia, Lua, Perl, shell,
+SQL, Solidity, Move, Zig, Nim/Crystal, and HTML/CSS. A rare or unknown
+language triggers research into its official documentation first —
+APIs are never invented. Honest scope: a lens is principles plus
+tooling, not a bundled compiler; the toolchain must exist (or be
+installed with your permission) before anything is claimed verified.
+Measured exercise: [LANGUAGE-TESTS.md](LANGUAGE-TESTS.md).
+
 ## Modes
 
 - `quick` small and clear: act, verify, report.
@@ -176,6 +193,10 @@ your machine and CI. Full guide: [docs/tools.md](docs/tools.md).
 - [WORKFLOW-COVERAGE.md](WORKFLOW-COVERAGE.md) — every coding phase mapped to its owner skill: brainstorm to incident.
 - `docs/muse-tools.md` — how each phase maps to Muse tools.
 - [EXAMPLES.md](EXAMPLES.md) — worked examples per phase and mode.
+- [docs/languages.md](docs/languages.md) — language lenses: detection,
+  idiom, AI traps, test strategy, verify commands per language.
+- [LANGUAGE-TESTS.md](LANGUAGE-TESTS.md) — measured language-lens
+  exercises (Python/JS run, Rust/Go static review).
 - [EXAMPLES-LANGUAGES.md](EXAMPLES-LANGUAGES.md) — JavaScript/TypeScript,
   Python, Rust/Go, and web project examples.
 - [RELEASE-v0.4.0.md](RELEASE-v0.4.0.md) — paste-ready release notes,
@@ -255,8 +276,16 @@ seluas yang tujuanmu layak dapatkan, tetap terarah dan jelas.
 Daftar pemicu lengkap ada di [CHEATSHEET.md](CHEATSHEET.md), contoh utuh
 di [WALKTHROUGH.md](WALKTHROUGH.md), tanya jawab di [FAQ.md](FAQ.md).
 
-**Bahasa pemrograman:** semua. Paket ini workflow, bukan framework;
-Muse menyesuaikan tes dan tool ke bahasa proyekmu.
+**Bahasa pemrograman:** semua, dengan lensa khusus per bahasa di
+[docs/languages.md](docs/languages.md): Rust, Go, TypeScript/JavaScript,
+Python, Java, Kotlin, Swift, C, C++, C#, PHP, Ruby, Elixir/Erlang,
+Haskell/OCaml/F#, Scala, Dart/Flutter, R, Julia, Lua, Perl, shell, SQL,
+Solidity, Move, Zig, Nim/Crystal, HTML/CSS. Tiap lensa berisi idiom yang
+benar, jebakan khas kode buatan AI, strategi tes, dan perintah verifikasi
+persis yang jadi gerbang ship. Bahasa langka/tak dikenal: Muse riset
+dokumentasi resminya dulu, tidak mengarang API. Jujur: lensa adalah
+prinsip + tooling, bukan compiler bawaan; toolchain harus benar-benar ada
+(atau dipasang atas izinmu) sebelum klaim terverifikasi.
 
 **Tools satu perintah** — tidak instal satu per satu (git, Node.js LTS,
 Python 3, ripgrep, jq, curl, make):

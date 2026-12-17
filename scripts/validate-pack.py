@@ -105,7 +105,8 @@ for p in root.rglob("*.md"):
             errors.append(f"{p.relative_to(root)}: placeholder left")
 for rel in ["scripts/bootstrap-tools.sh", "scripts/check-tools.py",
             "scripts/eval-pack.py", "tests/test_scripts.py", "tests/run.sh",
-            "docs/tools.md", "docs/README.md", "CODE_OF_CONDUCT.md",
+            "docs/tools.md", "docs/README.md", "docs/languages.md",
+            "LANGUAGE-TESTS.md", "CODE_OF_CONDUCT.md",
             "BENCHMARK-PROTOCOL.md", "CLAUDE-AUDIT-REVIEW.md", "GAP-HUNT.md"]:
     if not (root / rel).exists():
         errors.append(f"missing {rel}")

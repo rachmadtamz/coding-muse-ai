@@ -1,6 +1,6 @@
 ---
 name: coding-muse-ai
-description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark", "handoff", "serah terima", "quick", "cepat saja", "standard", "biasa saja", "deep", "mendalam", "stop max", "normal mode", "mode normal", or asks which coding skill applies. Picks exactly one skill per phase so nothing conflicts. Coding handoff and resume between sessions.
+description: Router for the Coding Muse AI pack. Use at the start of any coding task, or when the user says "coding mode", "mode coding", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "hypothesis tournament", "turnamen hipotesis", "competing approaches", "pendekatan bersaing", "benchmark", "handoff", "serah terima", "quick", "cepat saja", "standard", "biasa saja", "deep", "mendalam", "stop max", "normal mode", "mode normal", or asks which coding skill applies, or names a programming language to work in ("pakai Rust", "in Go", "lensa bahasa", "language lens"). Picks exactly one skill per phase so nothing conflicts. Coding handoff and resume between sessions.
 ---
 
 # Coding Muse AI — Router
@@ -45,6 +45,30 @@ feature outside the goal is proposed first, not silently built.
 Pick depth from complexity × stakes automatically; the user can force any mode.
 A mode stays on until switched off — "stop max", "normal mode", or
 "mode normal" switches max off; confirm switches in one line.
+
+## Language lens (before align/plan/build)
+
+Every coding task runs under a language lens from `docs/languages.md`:
+detection map, idiom, AI traps, test strategy, exact verify commands
+for Rust, Go, TypeScript/JavaScript, Python, Java, Kotlin, Swift, C,
+C++, C#, PHP, Ruby, Elixir/Erlang, Haskell/OCaml/F#, Scala,
+Dart/Flutter, R, Julia, Lua, Perl, shell, SQL, Solidity, Move, Zig,
+Nim/Crystal, and HTML/CSS.
+
+- The user's named language wins; never switch it without a strong
+  reason stated plainly and their agreement. Otherwise detect from the
+  repo manifest, then extensions. Mixed repos load one lens per part.
+- Load the lens before align/plan/build so spec, tickets, and estimates
+  respect the language's real constraints and tooling.
+- Verify the toolchain exists before claiming or running it. Missing
+  toolchain: say so, offer installation, install only with permission;
+  static-only work is labelled static.
+- Unknown or rare language: research official documentation and
+  idiomatic examples first; never invent APIs, flags, or package names.
+  Follow the rare-language protocol at the end of `docs/languages.md`.
+- The project's own formatter/lint/test configuration beats lens
+  defaults. A lens is principles plus tooling, not a bundled compiler:
+  it makes work careful in a language, it does not install one.
 
 ## Hard gates (benchmark-proven failure points)
 

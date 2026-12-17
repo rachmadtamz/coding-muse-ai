@@ -29,6 +29,17 @@ performance (N+1, unbounded loops, missing pagination), and failure modes
 the first rationalised away. Findings need a concrete failure scenario —
 input, state, wrong outcome — or they are opinions.
 
+## Language lens checklist
+
+Review the diff against the matching lens in `docs/languages.md`: its
+AI-trap list is a blocking checklist, not trivia (for example Rust
+`unwrap` on input paths, Go ignored errors and goroutine leaks,
+TypeScript `any`/floating promises, Python mutable defaults, SQL string
+building). A trap found in the diff is a finding with a concrete failure
+scenario. Also verify the lens's verify commands actually ran — format,
+lint, typecheck, tests, race/sanitizer/audit where the lens names them —
+and call out any that were skipped or unavailable.
+
 ## QA in the real thing
 
 - Exercise the built product the way users do: real browser/app/API, real

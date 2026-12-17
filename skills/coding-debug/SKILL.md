@@ -27,6 +27,17 @@ A fix without a reproduction is a guess. Earn the right to fix.
 7. **Regression-test.** The reproduction becomes a permanent test.
    Re-run the wider suite; confirm the rate is zero for flaky bugs.
 
+## Language lens while diagnosing
+
+Load the matching lens from `docs/languages.md` before hypothesising:
+its trap list is the first hypothesis pool (ownership/lifetime, race,
+null/undefined shape, async error swallowing, dialect/version mismatch),
+and its tooling names the fastest discriminating signal (race detector,
+sanitizers, type checker, profiler, REPL). Confirm the toolchain and
+language version actually present before trusting any of it; a bug that
+only exists in another version is diagnosed against that version's docs,
+labelled as such.
+
 ## Rules
 
 - One variable at a time. Shotgun changes destroy the evidence.

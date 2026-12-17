@@ -13,7 +13,9 @@ licenses of the six source projects:
 | [bmad-code-org/BMAD-METHOD](https://github.com/bmad-code-org/BMAD-METHOD) | MIT | Role lenses (analyst/PM/architect/dev/UX), PRD-to-stories flow, QA, retrospective |
 | [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) | MIT | Context engineering, fresh-context subagents, phase loop, STATE artifacts, parallel waves |
 
-All six are MIT-licensed. This pack is MIT-licensed; see [LICENSE](LICENSE).
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | MIT | Language/framework lens principles for docs/languages.md (v0.5.0): Rust, Go, Python, TypeScript, Java, Kotlin, Swift, C++, C#, Dart, Perl, Django/Laravel/Rails/Spring Boot/Quarkus patterns, rewritten originally |
+
+All sources are MIT-licensed. This pack is MIT-licensed; see [LICENSE](LICENSE).
 
 Per-item coverage of each source, including what was added in v0.3.3
 and what was deliberately not taken, is recorded in

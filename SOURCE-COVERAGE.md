@@ -107,3 +107,21 @@ branch menu, land→deploy→watch, honest verifier, stale-PR verdict, skill
 eval + failure diagnosis (`coding-ship`); handoff format, fail-closed
 evidence scope, grey-area classification, per-skill evidence status
 (router).
+
+## What v0.5.0 added (language lenses)
+
+`docs/languages.md` distils principles — rewritten originally, no
+verbatim text — from installed ECC language/framework skills:
+rust-patterns/rust-testing, golang-patterns/golang-testing,
+python-patterns/python-testing, typescript-patterns,
+java-coding-standards, kotlin-patterns/kotlin-testing,
+swift-concurrency-6-2/swiftui-patterns, cpp-coding-standards/
+cpp-testing, csharp-testing, dart-flutter-patterns, perl-patterns,
+and framework lenses django-patterns, laravel-patterns, rails-patterns,
+springboot-patterns, quarkus-patterns. Languages without an installed
+source skill (Elixir/Erlang, Haskell/OCaml/F#, Scala, R, Julia, Lua,
+shell, SQL, Solidity, Move, Zig, Nim/Crystal, HTML/CSS) are written
+from the same lens template — detection, idiom, AI traps, test
+strategy, verify commands — and labelled by the rare-language protocol
+when depth is thinner. The ECC skills themselves (hundreds of files,
+hooks, rules trees) are not bundled; only the per-language essence is.

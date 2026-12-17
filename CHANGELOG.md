@@ -1,4 +1,22 @@
 # Changelog
+## 0.5.0 — 2026-12-17
+- Language lenses: docs/languages.md with detection map, idiom, AI
+  traps, test strategy, and exact verify commands for Rust, Go,
+  TypeScript/JavaScript, Python, Java, Kotlin, Swift, C, C++, C#, PHP,
+  Ruby, Elixir/Erlang, Haskell/OCaml/F#, Scala, Dart/Flutter, R, Julia,
+  Lua, Perl, shell, SQL, Solidity, Move, Zig, Nim/Crystal, HTML/CSS,
+  plus a rare/unknown-language protocol (official docs first, never
+  invent APIs). Router loads the lens before align/plan/build and
+  verifies the toolchain exists; coding-build/review/debug use the trap
+  list as checklist; coding-ship gates on the lens verify line.
+  Principles distilled from installed ECC language/framework skills
+  (rust/golang/python/typescript/java/kotlin/swift/cpp/csharp/dart/
+  perl patterns, django/laravel/rails/spring/quarkus), rewritten
+  originally; see SOURCE-COVERAGE.md. Measured exercise in
+  LANGUAGE-TESTS.md: Python and JavaScript tasks run green, Rust/Go
+  static review against the lens (no Rust/Go toolchain on the test
+  machine, labelled static). Validator/eval now require
+  docs/languages.md and LANGUAGE-TESTS.md.
 ## 0.4.6 — 2026-12-17
 - Standard activation prompt added to README (EN + ID), CHEATSHEET, and
   FAQ, from a real two-Muse install report: post-install offers varied

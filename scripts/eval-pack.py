@@ -25,6 +25,7 @@ REQUIRED = [
     "FAQ.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "CONTRIBUTING.md",
     "SOURCE-COVERAGE.md", "WORKFLOW-COVERAGE.md", "EVAL.md",
     "docs/README.md", "docs/tools.md", "docs/muse-tools.md",
+    "docs/languages.md", "LANGUAGE-TESTS.md",
     "scripts/validate-pack.py", "scripts/check-tools.py",
     "scripts/bootstrap-tools.sh", "scripts/eval-pack.py",
     "tests/test_scripts.py", "tests/run.sh",

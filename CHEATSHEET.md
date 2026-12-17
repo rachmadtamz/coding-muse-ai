@@ -59,6 +59,16 @@ Both packs installed? Use the combined activation prompt in
 4. "Review diff ini secara adversarial." → multi-lens panel with evidence.
 5. "Sederhana saja: [tugas kecil]." → quick mode, smallest complete fix.
 
+## Languages
+
+Name any language ("pakai Rust", "in Go", "lensa bahasa") and the
+matching lens from docs/languages.md loads before work starts: idiom,
+AI traps, test strategy, exact verify commands. Full lenses: Rust, Go,
+TypeScript/JavaScript, Python, Java, Kotlin, Swift, C, C++, C#, PHP,
+Ruby, Elixir/Erlang, Haskell/OCaml/F#, Scala, Dart/Flutter, R, Julia,
+Lua, Perl, shell, SQL, Solidity, Move, Zig, Nim/Crystal, HTML/CSS.
+Rare language: official docs researched first, APIs never invented.
+
 ## Tools — one command
 
 ```bash

@@ -37,10 +37,19 @@ full source packs (superpowers, BMAD, …), expect overlap in planning/TDD
 rituals; this pack alone is the distilled set.
 
 ## Which programming languages are supported?
-All of them. The pack is workflow, not a framework: JavaScript/TypeScript,
-Python, Rust, Go, Java, C/C++, PHP, or anything else your project uses.
-Muse adapts tests and tooling to the project's language. Skill text is
-English with Indonesian triggers; you can work in either language.
+All of them, each with a dedicated lens in
+[docs/languages.md](docs/languages.md): detection from the repo
+manifest, idiomatic patterns, the traps AI-written code falls into,
+test strategy, and exact verify commands. Full lenses cover Rust, Go,
+TypeScript/JavaScript, Python, Java, Kotlin, Swift, C, C++, C#, PHP,
+Ruby, Elixir/Erlang, Haskell/OCaml/F#, Scala, Dart/Flutter, R, Julia,
+Lua, Perl, shell, SQL, Solidity, Move, Zig, Nim/Crystal, and HTML/CSS.
+A rare or unknown language is researched from its official
+documentation first; APIs are never invented. Honest scope: a lens is
+principles plus tooling, not a bundled compiler — the language
+toolchain must exist on the machine (or be installed with your
+permission) before results are claimed verified. Skill text is English
+with Indonesian triggers; you can work in either language.
 
 ## How do I update?
 Ask Muse to reinstall from the same URL; new versions replace the old
@@ -83,8 +92,14 @@ verifikasi 9 skill aktif. Tanpa akun/token/bayaran, repo-nya publik.
 **Skill tidak terpicu?** Sebut fasenya eksplisit, mis. "pakai coding-debug
 untuk bug ini", atau pakai kata pemicu di CHEATSHEET.md.
 
-**Bahasa pemrograman apa saja?** Semua. Paket ini workflow, bukan framework;
-Muse menyesuaikan ke bahasa proyekmu.
+**Bahasa pemrograman apa saja?** Semua, dengan lensa khusus per bahasa
+di docs/languages.md (idiom, jebakan khas AI, strategi tes, perintah
+verifikasi persis): Rust, Go, TypeScript/JavaScript, Python, Java,
+Kotlin, Swift, C, C++, C#, PHP, Ruby, Elixir/Erlang, Haskell/OCaml/F#,
+Scala, Dart/Flutter, R, Julia, Lua, Perl, shell, SQL, Solidity, Move,
+Zig, Nim/Crystal, HTML/CSS. Bahasa langka diriset dari dokumentasi
+resminya dulu, API tidak dikarang. Lensa adalah prinsip + tooling,
+bukan compiler bawaan.
 
 **Update/uninstall?** Instal ulang dari URL yang sama untuk update; minta
 Muse menghapus 9 skill `coding-*` untuk uninstall. Tidak ada binary,

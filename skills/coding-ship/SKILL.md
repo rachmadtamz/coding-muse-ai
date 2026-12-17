@@ -19,6 +19,16 @@ Ship agent-written code you can trust: the PR carries its own evidence.
 - State plainly what remains unverified or risky. Fact, assumption, and
   plan are labelled as what they are.
 
+## Language verify gate
+
+Shipping requires the matching lens's verify line from
+`docs/languages.md` run in this session — format check, lint,
+typecheck, tests, and the lens's extra gates (race detector, sanitizers,
+dependency audit, migration rehearsal) where named. A gate that could
+not run (toolchain missing, platform unavailable) is listed under
+Unverified with the exact command the user or CI must run; it is never
+silently treated as green.
+
 ## Ship summary gate
 
 Every deep/max delivery and every new project ends with a visible ship

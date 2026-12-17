@@ -38,6 +38,18 @@ Feedback loops are the speed limit. Build them first, then go fast safely.
 - The coordinator integrates, runs the full checks, and owns the result.
   Parallelism multiplies throughput; it never multiplies unverified claims.
 
+## Language lens while implementing
+
+Before writing code, load the matching lens from `docs/languages.md`
+(router detects the language). Implement in that language's idiom, not
+in translated habits from another language: error handling, concurrency,
+and resource ownership follow the lens and the codebase. Run the lens's
+verify commands (format, lint, typecheck, tests) after every meaningful
+change; a command that does not exist on this machine is reported as
+missing, never claimed as passed. New dependencies are verified in the
+official registry before use — invented package names are a known AI
+failure in every ecosystem.
+
 ## Close out
 
 Implementation ends with `coding-review` on the diff, then `coding-ship`.

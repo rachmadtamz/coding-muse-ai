@@ -18,6 +18,10 @@ Every document in this pack, by the question it answers.
 - [../EXAMPLES.md](../EXAMPLES.md) — worked examples per phase/mode.
 - [../EXAMPLES-LANGUAGES.md](../EXAMPLES-LANGUAGES.md) — JavaScript/
   TypeScript, Python, Rust/Go, web project examples.
+- [languages.md](languages.md) — language lenses: detection, idiom,
+  AI traps, test strategy, verify commands per language.
+- [../LANGUAGE-TESTS.md](../LANGUAGE-TESTS.md) — measured lens
+  exercises (Python/JS run, Rust/Go static).
 - [tools.md](tools.md) — one-command tool bootstrap and the doctor.
 - [muse-tools.md](muse-tools.md) — how each phase maps to Muse tools.
 - `../templates/` — spec, plan/STATE, ADR, glossary, review, ship
